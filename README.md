@@ -14,3 +14,5 @@ Channels belong to their owners. If a stream stops working, it will be cleaned i
 
 ## EPG (program guide)
 https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/final.xml.gz
+
+Iran / ایران — Persian channels from Iran and Finland.
