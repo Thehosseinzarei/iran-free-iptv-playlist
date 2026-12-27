@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playlist version="1" xmlns="http://xspf.org/ns/0/"><trackList>
+<track><title>Varzesh TV (1082p)</title><location>https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8</location></track>
+<track><title>Persiana Fight</title><location>https://fighthls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>تلوبیون اسپرت 1</title><location>https://ncdn.telewebion.ir/sport1/live/playlist.m3u8</location></track>
+<track><title>تلوبیون اسپرت 2</title><location>https://ncdn.telewebion.ir/sport2/live/playlist.m3u8</location></track>
+<track><title>تلوبیون اسپرت 3</title><location>https://ncdn.telewebion.ir/sport3/live/playlist.m3u8</location></track>
+<track><title>IRIB Omid (1082p)</title><location>http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8</location></track>
+<track><title>Omid e Iran TV</title><location>https://oitnhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>امید</title><location>https://ncdn.telewebion.ir/omid/live/playlist.m3u8</location></track>
+<track><title>Pooya TV (1080p)</title><location>https://ncdn.telewebion.ir/pooya/live/playlist.m3u8</location></track>
+<track><title>Pooya TV Plus (576p)</title><location>https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8</location></track>
+<track><title>Persiana Junior</title><location>https://junhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Golkhane Tv (720p)</title><location>https://ncdn.telewebion.ir/golkhane/live/playlist.m3u8</location></track>
+<track><title>HodHod Farsi TV (1080p)</title><location>https://northtelecom.b-cdn.net/hodhodtv.m3u8</location></track>
+<track><title>Tamasha (1082p)</title><location>http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8</location></track>
+<track><title>تماشا</title><location>https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8</location></track>
+<track><title>Namayesh TV (1080p)</title><location>https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8</location></track>
+<track><title>iFilm Persian (1080p)</title><location>https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8</location></track>
+<track><title>iFilm Persian group-title="فیلم و موسیقی"</title><location>https://live.presstv.co.uk/hls/ifilmfa.m3u8</location></track>
+<track><title>Persiana Series</title><location>https://onehls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Cinema</title><location>https://cinehls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>AVA Series</title><location>https://avaserieshls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Afra Film</title><location>https://afrafhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Cafe Film</title><location>https://cafefhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Grand Cinema</title><location>https://gcinemahls.wns.live/hls/stream.m3u8</location></track>
+<track><title>iFilm 2</title><location>https://live.presstv.co.uk/hls/ifilm2.m3u8</location></track>
+<track><title>iFilm Arabic group-title="فیلم و موسیقی"</title><location>https://live.presstv.co.uk/hls/ifilmar.m3u8</location></track>
+<track><title>iFilm English group-title="فیلم و موسیقی"</title><location>https://live.presstv.co.uk/hls/ifilmen.m3u8</location></track>
+<track><title>Meta Film TV</title><location>https://metafilmhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Classic TV</title><location>https://clshls.wns.live/hls/stream.m3u8</location></track>
+<track><title>BBC Persian (1080p)</title><location>https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/t=3840/v=pv14/b=5070016/main.m3u8</location></track>
+<track><title>Iran International (1080p)</title><location>https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8</location></track>
+<track><title>ایران اینترنشنال</title><location>https://live.livetvstream.co.uk/LS-63503-4/index.m3u8</location></track>
+<track><title>VoA TV Persian (1080p)</title><location>https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8</location></track>
+<track><title>رادیو فردا TV</title><location>https://rferl-ingest.akamaized.net/hls/live/2121768/tvmc01/playlist.m3u8</location></track>
+<track><title>MBC Persia</title><location>https://hls.mbcpersia.live/hls/stream.m3u8</location></track>
+<track><title>MBC Persia (1080p)</title><location>https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8</location></track>
+<track><title>IRIB 3 (1082p)</title><location>http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8</location></track>
+<track><title>شبکه 3</title><location>https://ncdn.telewebion.ir/tv3/live/playlist.m3u8</location></track>
+<track><title>IRIB 1 (1080p)</title><location>https://ncdn.telewebion.ir/tv1/live/playlist.m3u8</location></track>
+<track><title>IRIB 2 (1082p)</title><location>http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8</location></track>
+<track><title>شبکه 2</title><location>https://ncdn.telewebion.ir/tv2/live/playlist.m3u8</location></track>
+<track><title>Nasim (1080p)</title><location>https://ncdn.telewebion.ir/nasim/live/playlist.m3u8</location></track>
+<track><title>AVA Family</title><location>https://familyhls.avatv.live/hls/stream.m3u8</location></track>
+<track><title>PMC</title><location>https://pmchls.wns.live/hls/stream.m3u8</location></track>
+<track><title>PMC Royale (1080p)</title><location>https://pmcrohls.wns.live/hls/stream.m3u8</location></track>
+<track><title>PMC Select</title><location>https://s5.radio.co/sf0a1af54c/listen</location></track>
+<track><title>PBC Tapesh TV (720p)</title><location>https://iptv.tapesh.tv/tapesh/playlist.m3u8</location></track>
+<track><title>تپش ایران</title><location>https://iptv.tapesh.tv/tapeshiran/playlist.m3u8</location></track>
+<track><title>پرس TV</title><location>https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8</location></track>
+<track><title>پرس تی‌وی</title><location>https://ncdn.telewebion.ir/presstv/live/playlist.m3u8</location></track>
+<track><title>IRIB 4 (576p)</title><location>http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8</location></track>
+<track><title>شبکه 4</title><location>https://ncdn.telewebion.ir/tv4/live/playlist.m3u8</location></track>
+<track><title>Ofogh TV (1080p)</title><location>https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8</location></track>
+<track><title>IRIB Mostanad (1080p)</title><location>https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8</location></track>
+<track><title>IRINN (1080p)</title><location>https://ncdn.telewebion.ir/irinn/live/playlist.m3u8</location></track>
+<track><title>IRINN 2 (1080p)</title><location>https://ncdn.telewebion.ir/irinn2/live/playlist.m3u8</location></track>
+<track><title>Persiana Comedy</title><location>https://comedyhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Docs</title><location>https://scihls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Family</title><location>https://familyhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Folk</title><location>https://sonhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Iranian</title><location>https://irhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Korea</title><location>https://korhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Medical</title><location>https://phd2hls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Nostalgia</title><location>https://noshls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Plus</title><location>https://euhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Travel</title><location>https://ptravelhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Turkiye</title><location>https://turkhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Persiana Vibe</title><location>https://raphls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>4 Music</title><location>https://musichls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Avang TV (1080p)</title><location>https://hls.avang.live/hls/stream.m3u8</location></track>
+<track><title>Navahang TV (720p)</title><location>https://hls.navahang.live/hls/stream.m3u8</location></track>
+<track><title>سان موزیک</title><location>https://hls.sunmusic.live/hls/stream.m3u8</location></track>
+<track><title>ABC News</title><location>https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8</location></track>
+<track><title>BBC News</title><location>https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8</location></track>
+<track><title>CBS News</title><location>https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8</location></track>
+<track><title>DW News</title><location>https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8</location></track>
+<track><title>Newsmax</title><location>https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8</location></track>
+<track><title>IRIB UHD (2160p)</title><location>https://ncdn.telewebion.ir/faratar/live/playlist.m3u8</location></track>
+<track><title>247 Box TV</title><location>https://hls.247box.live/hls/stream.m3u8</location></track>
+<track><title>4Kurd</title><location>https://4kuhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>4U TV (720p)</title><location>https://hls.4utv.live/hls/stream.m3u8</location></track>
+<track><title>Abadan TV (1080p)</title><location>https://ncdn.telewebion.ir/abadan/live/playlist.m3u8</location></track>
+<track><title>Aflak TV (576p)</title><location>https://ncdn.telewebion.ir/aflak/live/playlist.m3u8</location></track>
+<track><title>AFN TV (720p)</title><location>https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8</location></track>
+<track><title>Aftab TV (1080p)</title><location>https://ncdn.telewebion.ir/aftab/live/playlist.m3u8</location></track>
+<track><title>Al Arabiya</title><location>https://av.alarabiya.net/alarabiapublish/alarabiya_1080p/chunks.m3u8</location></track>
+<track><title>Al Jazeera Arabic</title><location>https://live-hls-web-aja.getaj.net/AJA/01.m3u8</location></track>
+<track><title>Alborz TV (1080p)</title><location>https://ncdn.telewebion.ir/alborz/live/playlist.m3u8</location></track>
+<track><title>Amouzesh TV (576p)</title><location>https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8</location></track>
+<track><title>Ara TV (720p)</title><location>https://ncdn.telewebion.ir/ara/live/playlist.m3u8</location></track>
+<track><title>Arax TV</title><location>https://araxhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Arko TV</title><location>https://arkhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Atrak TV (576p)</title><location>https://ncdn.telewebion.ir/atrak/live/playlist.m3u8</location></track>
+<track><title>Baran TV (1080p)</title><location>https://ncdn.telewebion.ir/baran/live/playlist.m3u8</location></track>
+<track><title>BBC-Earth</title><location>https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8</location></track>
+<track><title>Bloomberg</title><location>https://liveproduseast.global.ssl.fastly.net/us/index.m3u8</location></track>
+<track><title>Boushehr TV (576p)</title><location>https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8</location></track>
+<track><title>CGTN English</title><location>https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8</location></track>
+<track><title>Dej TV</title><location>https://rdejhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Dena TV (576p)</title><location>https://ncdn.telewebion.ir/dena/live/playlist.m3u8</location></track>
+<track><title>Didgah TV (576p)</title><location>https://media.streambrothers.com:1936/8276/8276/playlist.m3u8</location></track>
+<track><title>Energy (Iran) (1080p)</title><location>https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8</location></track>
+<track><title>English Club TV</title><location>https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8</location></track>
+<track><title>Erfan Halgheh TV (720p)</title><location>https://hls.erfanhalgheh.live/hls/stream.m3u8</location></track>
+<track><title>Eshragh Network (1080p)</title><location>https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8</location></track>
+<track><title>Fars TV (1080p)</title><location>https://ncdn.telewebion.ir/fars/live/playlist.m3u8</location></track>
+<track><title>Fashion TV</title><location>https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8</location></track>
+<track><title>France 24 EN</title><location>https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8</location></track>
+<track><title>FX 2</title><location>https://toonixhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Ganj e Hozour TV (1080p)</title><location>https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8</location></track>
+<track><title>Gold Star</title><location>https://moviethls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Habib TV (720p)</title><location>https://ncdn.telewebion.ir/habib/live/playlist.m3u8</location></track>
+<track><title>Hamedan TV (1080p)</title><location>https://ncdn.telewebion.ir/sina/live/playlist.m3u8</location></track>
+<track><title>Hamoon TV (1080p)</title><location>https://ncdn.telewebion.ir/hamoon/live/playlist.m3u8</location></track>
+<track><title>ICnet 1</title><location>https://icnet1hls.wns.live/hls/stream.m3u8</location></track>
+<track><title>ICnet 2</title><location>https://icnet2hls.wns.live/hls/stream.m3u8</location></track>
+<track><title>icnet 3</title><location>https://ic3hls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Ilam TV (576p)</title><location>https://ncdn.telewebion.ir/ilam/live/playlist.m3u8</location></track>
+<track><title>Iran Jewish TV (720p)</title><location>http://iran620.com:1935/live/IranJewishTv/playlist.m3u8</location></track>
+<track><title>Iran National Revolution TV</title><location>https://hls.irannrtv.live/hls/stream.m3u8</location></track>
+<track><title>Isfahan TV (576p)</title><location>https://ncdn.telewebion.ir/esfahan/live/playlist.m3u8</location></track>
+<track><title>Jahanbin TV (576p)</title><location>https://ncdn.telewebion.ir/jahanbin/live/playlist.m3u8</location></track>
+<track><title>Kanal Jadid</title><location>https://kjhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Kerman TV (1080p)</title><location>https://ncdn.telewebion.ir/kerman/live/playlist.m3u8</location></track>
+<track><title>Khalij-e Fars TV (576p)</title><location>https://ncdn.telewebion.ir/khalijefars/live/playlist.m3u8</location></track>
+<track><title>Khavaran TV (576p)</title><location>https://ncdn.telewebion.ir/khavaran/live/playlist.m3u8</location></track>
+<track><title>Khorasan Razavi TV (1080p)</title><location>https://ncdn.telewebion.ir/khorasanrazavi/live/playlist.m3u8</location></track>
+<track><title>Khozestan TV (1080p)</title><location>https://ncdn.telewebion.ir/khoozestan/live/playlist.m3u8</location></track>
+<track><title>KIRN 670</title><location>https://ice41.securenetsystems.net/KIRN</location></track>
+<track><title>Kish TV (576p)</title><location>https://ncdn.telewebion.ir/kish/live/playlist.m3u8</location></track>
+<track><title>Kordestan TV (576p)</title><location>https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8</location></track>
+<track><title>LabbaykTV (720p)</title><location>https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8</location></track>
+<track><title>LoveWorld Persia (720p)</title><location>https://cdn3.wowza.com/5/aVJETlF0UFdmYTFu/LWPP/ngrp:persia.stream_all/playlist.m3u8</location></track>
+<track><title>Maah TV (720p)</title><location>https://hls.maahtv.live/hls/stream.m3u8</location></track>
+<track><title>Mahabad TV (576p)</title><location>https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8</location></track>
+<track><title>Marjaeyat TV Persian (240p) [Not 24/7]</title><location>https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8</location></track>
+<track><title>Miami TV</title><location>https://59ec5453559f0.streamlock.net/miamitv/smil:WEB4141/chunklist.m3u8</location></track>
+<track><title>Mihan TV (1080p)</title><location>https://iptv.mihantv.com/mihantv/playlist.m3u8</location></track>
+<track><title>MTC</title><location>https://mtchls.wns.live/hls/stream.m3u8</location></track>
+<track><title>National Iranian Congress TV</title><location>https://tv.iraniancongress.com/stream/tv.m3u8</location></track>
+<track><title>NHK World</title><location>https://nhk.lls.pbs.org/index.m3u8</location></track>
+<track><title>Noor TV (Iran) (576p)</title><location>https://ncdn.telewebion.ir/noor/live/playlist.m3u8</location></track>
+<track><title>Nour TV</title><location>https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8</location></track>
+<track><title>OXIR TV</title><location>https://hls.oxir.live/hls/stream.m3u8</location></track>
+<track><title>Palestinetv (720p)</title><location>https://ncdn.telewebion.ir/palestine/live/playlist.m3u8</location></track>
+<track><title>Pars TV</title><location>https://parshls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Payam Javan TV (720p) [Not 24/7]</title><location>https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8</location></track>
+<track><title>Payame Aramesh TV (720p)</title><location>https://hls.keshishhamid.live/hls/stream.m3u8</location></track>
+<track><title>Payvand TV (Iran) (720p) [Not 24/7]</title><location>https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8</location></track>
+<track><title>Qazvin TV (576p)</title><location>https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8</location></track>
+<track><title>RasoulallahTv (1080p)</title><location>https://avr.host247.net/live/rasoulallahtv/playlist.m3u8</location></track>
+<track><title>Razavi TV (720p)</title><location>https://ncdn.telewebion.ir/razavi/live/playlist.m3u8</location></track>
+<track><title>Reality</title><location>https://realhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>RFI فارسی</title><location>https://rfipersan96k.ice.infomaniak.ch/rfipersan-96k.mp3</location></track>
+<track><title>RJTV (1080p)</title><location>https://rjtvhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Roya TV (720p)</title><location>https://ncdn.telewebion.ir/iribu/live/playlist.m3u8</location></track>
+<track><title>Russia Today</title><location>https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8</location></track>
+<track><title>Sabalan TV (576p)</title><location>https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8</location></track>
+<track><title>Sabz TV (576p)</title><location>https://ncdn.telewebion.ir/sabz/live/playlist.m3u8</location></track>
+<track><title>Sahand TV (1080p)</title><location>https://ncdn.telewebion.ir/sahand/live/playlist.m3u8</location></track>
+<track><title>Salamat TV (576p)</title><location>https://ncdn.telewebion.ir/salamat/live/playlist.m3u8</location></track>
+<track><title>Sarbedaran TV (720p)</title><location>https://ncdn.telewebion.ir/sarbedaran/live/playlist.m3u8</location></track>
+<track><title>Semnan TV (576p)</title><location>https://ncdn.telewebion.ir/semnan/live/playlist.m3u8</location></track>
+<track><title>Sepehr TV (720p)</title><location>https://ncdn.telewebion.ir/sepehr/live/playlist.m3u8</location></track>
+<track><title>Setareh TV</title><location>https://setarehhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>SetMix</title><location>https://setmixhls.persiana.live/hls/stream.m3u8</location></track>
+<track><title>Shabakeh 7</title><location>https://sh7hls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Simaye Azadi (1080p)</title><location>https://simaytv.akamaized.net/hls/live/2043550/simayhls/index.m3u8</location></track>
+<track><title>SL 1</title><location>https://slonehls.wns.live/hls/stream.m3u8</location></track>
+<track><title>SL 2</title><location>https://sltwohls.wns.live/hls/stream.m3u8</location></track>
+<track><title>T2 TV</title><location>https://t2hls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Tabarestan TV (576p)</title><location>https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8</location></track>
+<track><title>Tehran TV (1080p)</title><location>https://ncdn.telewebion.ir/tehran/live/playlist.m3u8</location></track>
+<track><title>Tin TV (720p)</title><location>https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8</location></track>
+<track><title>TM TV (United States) (720p)</title><location>https://hls.tmtv.live/hls/stream.m3u8</location></track>
+<track><title>Travelxp</title><location>https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8</location></track>
+<track><title>TRT World</title><location>https://tv-trtworld.medya.trt.com.tr/master.m3u8</location></track>
+<track><title>True-Crime</title><location>https://amg00376-magellan-amg00376c11-rakuten-us-1700.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowww-rakutenus/playlist.m3u8</location></track>
+<track><title>TV ITN</title><location>https://itnhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>TVA Nava (720p)</title><location>https://ncdn.telewebion.ir/nava/live/playlist.m3u8</location></track>
+<track><title>West Azerbaijan TV (576p)</title><location>https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8</location></track>
+<track><title>WION</title><location>https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8</location></track>
+<track><title>Yazd TV (576p)</title><location>https://ncdn.telewebion.ir/taban/live/playlist.m3u8</location></track>
+<track><title>YourTime TV</title><location>https://hls.yourtime.live/hls/stream.m3u8</location></track>
+<track><title>Zagros TV (Iran) (576p)</title><location>https://ncdn.telewebion.ir/zagros/live/playlist.m3u8</location></track>
+<track><title>Zed TV</title><location>https://zedhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>اسرائیل پارس</title><location>https://live.pars-israel.com/tmp_hls/iptv/index.m3u8</location></track>
+<track><title>الجزیره انگلیسی</title><location>https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8</location></track>
+<track><title>ایران فردا</title><location>https://hls.iranfarda.live/hls/stream.m3u8</location></track>
+<track><title>بسیج</title><location>https://ncdn.telewebion.ir/basij/live/playlist.m3u8</location></track>
+<track><title>زعفران</title><location>https://ncdn.telewebion.ir/zaferan/live/playlist.m3u8</location></track>
+<track><title>زن TV</title><location>https://wmtvhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>مثبت یک</title><location>https://ncdn.telewebion.ir/tv1plus/live/playlist.m3u8</location></track>
+<track><title>ملی گرا</title><location>https://mellihls.wns.live/hls/stream.m3u8</location></track>
+<track><title>مکران</title><location>https://ncdn.telewebion.ir/makran/live/playlist.m3u8</location></track>
+<track><title>نت TV</title><location>https://nethls.wns.live/hls/stream.m3u8</location></track>
+<track><title>نصف جهان</title><location>https://ncdn.telewebion.ir/nesfejahan/live/playlist.m3u8</location></track>
+<track><title>نوین</title><location>https://stream.novin.live/hls/playlist.m3u8</location></track>
+<track><title>نگارستان</title><location>https://ncdn.telewebion.ir/negarestan/live/playlist.m3u8</location></track>
+<track><title>کارون</title><location>https://ncdn.telewebion.ir/karoon/live/playlist.m3u8</location></track>
+<track><title>کاسپین</title><location>https://ncdn.telewebion.ir/caspian/live/playlist.m3u8</location></track>
+<track><title>Al-Mahdi TV (1080p)</title><location>https://iptv.almahditv.com/almahditv/playlist.m3u8</location></track>
+<track><title>Imam Hussein TV 6 (1080p)</title><location>http://live.imamhossaintv.com/live/ih6.m3u8</location></track>
+<track><title>Kalemeh TV</title><location>https://klmhls.wns.live/hls/stream.m3u8</location></track>
+<track><title>Mohabat TV (Iran) (540p)</title><location>http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8</location></track>
+<track><title>Mohabat TV (United States) (540p)</title><location>http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8</location></track>
+<track><title>Quran TV (Iran) (1080p)</title><location>https://ncdn.telewebion.ir/quran/live/playlist.m3u8</location></track>
+<track><title>Rahe Nejat TV (720p)</title><location>https://hls.rahenejat.live/hls/stream.m3u8</location></track>
+<track><title>Sat 7 Pars</title><location>https://sat7phls.wns.live/hls/stream.m3u8</location></track>
+<track><title>TBN Nejat TV</title><location>https://hls.nejat.live/hls/stream.m3u8</location></track>
+<track><title>Velayat TV (720p)</title><location>https://ncdn.telewebion.ir/velayat/live/playlist.m3u8</location></track>
+<track><title>Velayat TV Network (480p)</title><location>https://nl.livekadeh.com/hls2/velayattv.m3u8</location></track>
+<track><title>العالم</title><location>https://ncdn.telewebion.ir/alalam/live/playlist.m3u8</location></track>
+<track><title>الکوثر</title><location>https://ncdn.telewebion.ir/kawthar/live/playlist.m3u8</location></track>
+<track><title>Amu TV</title><location>https://jmc-live.ercdn.net/amutv/amutv.m3u8</location></track>
+<track><title>Tamadon TV (720p)</title><location>https://hls.tamadon.live/hls/stream.m3u8</location></track>
+<track><title>RTA (1080p)</title><location>https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8</location></track>
+<track><title>WiseHumanTv (1080p)</title><location>https://avr.host247.net/live/WiseHumanTv/playlist.m3u8</location></track>
+<track><title>Yle TV1 (720p)</title><location>http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8</location></track>
+<track><title>Yle TV2 (1080p)</title><location>http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8</location></track>
+<track><title>MTV3 (720p)</title><location>https://live-fi.tvkaista.net/mtv3/live.m3u8</location></track>
+<track><title>Nelonen (720p)</title><location>https://live-fi.tvkaista.net/nelonen/live.m3u8</location></track>
+<track><title>MTV Sub (720p)</title><location>https://live-fi.tvkaista.net/sub/live.m3u8</location></track>
+<track><title>Jim (720p)</title><location>https://live-fi.tvkaista.net/jim/live.m3u8?hd=true</location></track>
+<track><title>Liv (720p)</title><location>https://live-fi.tvkaista.net/liv/live.m3u8?hd=true</location></track>
+<track><title>MTV Ava (720p)</title><location>https://live-fi.tvkaista.net/ava/live.m3u8</location></track>
+<track><title>Hero (720p) [Not 24/7]</title><location>https://live-fi.tvkaista.net/hero/live.m3u8?hd=true</location></track>
+<track><title>Yle Teema &amp; Fem (1080p)</title><location>http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8</location></track>
+<track><title>STAR Channel (720p)</title><location>https://live-fi.tvkaista.net/star-channel/live.m3u8</location></track>
+<track><title>Disney Channel Scandinavia (360p)</title><location>http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8</location></track>
+<track><title>Nicktoons Scandinavia (576p)</title><location>http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8</location></track>
+<track><title>National Geographic (Finland) (720p) [Geo-blocked]</title><location>https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true</location></track>
+<track><title>Eveo (720p) [Not 24/7]</title><location>https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true</location></track>
+<track><title>Onni TV (720p)</title><location>https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8</location></track>
+<track><title>Taivas TV7 (720p)</title><location>https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8</location></track>
+<track><title>JRTV Jarviradio (720p)</title><location>https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8</location></track>
+<track><title>Nar-TV (360p)</title><location>https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8</location></track>
+<track><title>like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Travel",RTG int.</title><location>http://213.91.179.28:8000/play/a0bw</location></track>
+</trackList></playlist>
