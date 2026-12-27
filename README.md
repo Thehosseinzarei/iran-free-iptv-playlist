@@ -34,3 +34,7 @@ https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/final.xml.g
 - playlist.csv — Excel
 - playlist.pls — VLC / Winamp
 - playlist.xspf — VLC
+- playlist-kodi.m3u — Kodi / TVHeadend with channel numbers
+- xtream.json — Xtream Codes style structure
+- userbouquet.iran_free_iptv.tv — Enigma2 receivers
+- channels.xml — XMLTV channel list for EPG matching
