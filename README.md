@@ -11,3 +11,6 @@ https://raw.githubusercontent.com/Thehosseinzarei/free-iptv-playlist/main/playli
 ## Note
 Only free, publicly available streams. No paid or locked channels.
 Channels belong to their owners. If a stream stops working, it will be cleaned in updates.
+
+## EPG (program guide)
+https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/final.xml.gz
