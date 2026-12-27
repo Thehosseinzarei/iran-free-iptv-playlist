@@ -1,0 +1,2507 @@
+{
+  "user_info": {
+    "username": "free",
+    "status": "Active",
+    "exp_date": null
+  },
+  "categories": [
+    {
+      "category_id": "1",
+      "category_name": "Sports"
+    },
+    {
+      "category_id": "2",
+      "category_name": "تلوبیون"
+    },
+    {
+      "category_id": "3",
+      "category_name": "Kids"
+    },
+    {
+      "category_id": "4",
+      "category_name": "Entertainment"
+    },
+    {
+      "category_id": "5",
+      "category_name": "سراسری"
+    },
+    {
+      "category_id": "6",
+      "category_name": "Undefined"
+    },
+    {
+      "category_id": "7",
+      "category_name": "Movies"
+    },
+    {
+      "category_id": "8",
+      "category_name": "فیلم و موسیقی"
+    },
+    {
+      "category_id": "9",
+      "category_name": "Series"
+    },
+    {
+      "category_id": "10",
+      "category_name": "Classic"
+    },
+    {
+      "category_id": "11",
+      "category_name": "News"
+    },
+    {
+      "category_id": "12",
+      "category_name": "اخبار فارسی"
+    },
+    {
+      "category_id": "13",
+      "category_name": "جم تی وی"
+    },
+    {
+      "category_id": "14",
+      "category_name": "General"
+    },
+    {
+      "category_id": "15",
+      "category_name": "Family"
+    },
+    {
+      "category_id": "16",
+      "category_name": "Music"
+    },
+    {
+      "category_id": "17",
+      "category_name": "رادیو فارسی"
+    },
+    {
+      "category_id": "18",
+      "category_name": "شبکه‌های فارسی"
+    },
+    {
+      "category_id": "19",
+      "category_name": "شبکه‌های خارجی"
+    },
+    {
+      "category_id": "20",
+      "category_name": "بین‌المللی"
+    },
+    {
+      "category_id": "21",
+      "category_name": "Culture"
+    },
+    {
+      "category_id": "22",
+      "category_name": "Comedy"
+    },
+    {
+      "category_id": "23",
+      "category_name": "Documentary"
+    },
+    {
+      "category_id": "24",
+      "category_name": "Education"
+    },
+    {
+      "category_id": "25",
+      "category_name": "Classic;Music"
+    },
+    {
+      "category_id": "26",
+      "category_name": "پرشیانا"
+    },
+    {
+      "category_id": "27",
+      "category_name": "Religious"
+    },
+    {
+      "category_id": "28",
+      "category_name": "همه"
+    },
+    {
+      "category_id": "29",
+      "category_name": "Travel"
+    }
+  ],
+  "streams": [
+    {
+      "num": 1,
+      "name": "Varzesh TV (1082p)",
+      "stream_type": "live",
+      "stream_id": 1,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png",
+      "epg_channel_id": "VarzeshTV.ir@SD",
+      "category_id": "1",
+      "direct_source": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8"
+    },
+    {
+      "num": 2,
+      "name": "Persiana Fight",
+      "stream_type": "live",
+      "stream_id": 2,
+      "stream_icon": "",
+      "epg_channel_id": "PersianaFight.fr@HD",
+      "category_id": "1",
+      "direct_source": "https://fighthls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 3,
+      "name": "تلوبیون اسپرت 1",
+      "stream_type": "live",
+      "stream_id": 3,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/7bc81b96-3a06-4d5a-9349-a3ed837e3f0f/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/sport1/live/playlist.m3u8"
+    },
+    {
+      "num": 4,
+      "name": "تلوبیون اسپرت 2",
+      "stream_type": "live",
+      "stream_id": 4,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/1e069759-9dc0-47bd-b95c-9ea1891849ee/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/sport2/live/playlist.m3u8"
+    },
+    {
+      "num": 5,
+      "name": "تلوبیون اسپرت 3",
+      "stream_type": "live",
+      "stream_id": 5,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/b3f16501-cca7-415c-8069-79de502eeeba/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/sport3/live/playlist.m3u8"
+    },
+    {
+      "num": 6,
+      "name": "IRIB Omid (1082p)",
+      "stream_type": "live",
+      "stream_id": 6,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png",
+      "epg_channel_id": "IRIBOmid.ir@SD",
+      "category_id": "3",
+      "direct_source": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8"
+    },
+    {
+      "num": 7,
+      "name": "Omid e Iran TV",
+      "stream_type": "live",
+      "stream_id": 7,
+      "stream_icon": "https://i.imgur.com/CeMf68L.png",
+      "epg_channel_id": "OmideIranTV.us@SD",
+      "category_id": "4",
+      "direct_source": "https://oitnhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 8,
+      "name": "امید",
+      "stream_type": "live",
+      "stream_id": 8,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/NzRjZTk4ZmFjMGNlNzMzMjM2N2JjYWE1YTFmYmVkOTMzYTVmNzgzNzk1ZGZlMDJiMGM5NzU1YTM3NDkyZmY0Zg/default",
+      "epg_channel_id": "IRIBOmid.ir",
+      "category_id": "5",
+      "direct_source": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8"
+    },
+    {
+      "num": 9,
+      "name": "Pooya TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 9,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png",
+      "epg_channel_id": "PooyaTV.ir@SD",
+      "category_id": "3",
+      "direct_source": "https://ncdn.telewebion.ir/pooya/live/playlist.m3u8"
+    },
+    {
+      "num": 10,
+      "name": "Pooya TV Plus (576p)",
+      "stream_type": "live",
+      "stream_id": 10,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/5/5a/POOYA_tv_2.png",
+      "epg_channel_id": "PooyaTVPlus.ir@SD",
+      "category_id": "3",
+      "direct_source": "https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8"
+    },
+    {
+      "num": 11,
+      "name": "Persiana Junior",
+      "stream_type": "live",
+      "stream_id": 11,
+      "stream_icon": "https://i.imgur.com/zeKHZYG.png",
+      "epg_channel_id": "PersianaJunior.fr@SD",
+      "category_id": "3",
+      "direct_source": "https://junhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 12,
+      "name": "Golkhane Tv (720p)",
+      "stream_type": "live",
+      "stream_id": 12,
+      "stream_icon": "https://static.telewebion.com/channelsLogo/686599d8-c1ee-4557-aa72-b1293a21906d/default",
+      "epg_channel_id": "GolkhaneTv.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/golkhane/live/playlist.m3u8"
+    },
+    {
+      "num": 13,
+      "name": "HodHod Farsi TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 13,
+      "stream_icon": "https://i.imgur.com/l8XMKTT.png",
+      "epg_channel_id": "HodHodFarsiTV.ir@SD",
+      "category_id": "3",
+      "direct_source": "https://northtelecom.b-cdn.net/hodhodtv.m3u8"
+    },
+    {
+      "num": 14,
+      "name": "Tamasha (1082p)",
+      "stream_type": "live",
+      "stream_id": 14,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png",
+      "epg_channel_id": "Tamasha.ir@SD",
+      "category_id": "7",
+      "direct_source": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8"
+    },
+    {
+      "num": 15,
+      "name": "تماشا",
+      "stream_type": "live",
+      "stream_id": 15,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/N2ZjYjI0ZWFmMDdhZTk0MTljZjg5NDI1MjVhYzFjNThiNWU4NDVlMjJlYTI4MWRkMjI1Mjc2YmJmN2FiMzVjYw/default",
+      "epg_channel_id": "Tamasha.ir",
+      "category_id": "5",
+      "direct_source": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8"
+    },
+    {
+      "num": 16,
+      "name": "Namayesh TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 16,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Namayesh_TV_logo.svg/960px-Namayesh_TV_logo.svg.png",
+      "epg_channel_id": "NamayeshTV.ir@SD",
+      "category_id": "4",
+      "direct_source": "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8"
+    },
+    {
+      "num": 17,
+      "name": "iFilm Persian (1080p)",
+      "stream_type": "live",
+      "stream_id": 17,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
+      "epg_channel_id": "iFilmPersian.ir@SD",
+      "category_id": "7",
+      "direct_source": "https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8"
+    },
+    {
+      "num": 18,
+      "name": "iFilm Persian group-title=\"فیلم و موسیقی\"",
+      "stream_type": "live",
+      "stream_id": 18,
+      "stream_icon": "",
+      "epg_channel_id": "iFilmPersian.ir@SD",
+      "category_id": "8",
+      "direct_source": "https://live.presstv.co.uk/hls/ifilmfa.m3u8"
+    },
+    {
+      "num": 19,
+      "name": "Persiana Series",
+      "stream_type": "live",
+      "stream_id": 19,
+      "stream_icon": "",
+      "epg_channel_id": "PersianaSeries.fr@HD",
+      "category_id": "9",
+      "direct_source": "https://onehls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 20,
+      "name": "Persiana Cinema",
+      "stream_type": "live",
+      "stream_id": 20,
+      "stream_icon": "https://i.imgur.com/hgIro9r.png",
+      "epg_channel_id": "PersianaCinema.fr@SD",
+      "category_id": "7",
+      "direct_source": "https://cinehls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 21,
+      "name": "AVA Series",
+      "stream_type": "live",
+      "stream_id": 21,
+      "stream_icon": "https://i.imgur.com/8AfAfZE.png",
+      "epg_channel_id": "AVASeries.ir@SD",
+      "category_id": "9",
+      "direct_source": "https://avaserieshls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 22,
+      "name": "Afra Film",
+      "stream_type": "live",
+      "stream_id": 22,
+      "stream_icon": "",
+      "epg_channel_id": "AfraFilm.ir@SD",
+      "category_id": "7",
+      "direct_source": "https://afrafhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 23,
+      "name": "Cafe Film",
+      "stream_type": "live",
+      "stream_id": 23,
+      "stream_icon": "",
+      "epg_channel_id": "CafeFilm.ir@SD",
+      "category_id": "7",
+      "direct_source": "https://cafefhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 24,
+      "name": "Grand Cinema",
+      "stream_type": "live",
+      "stream_id": 24,
+      "stream_icon": "",
+      "epg_channel_id": "GrandCinema.tr@SD",
+      "category_id": "7",
+      "direct_source": "https://gcinemahls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 25,
+      "name": "iFilm 2",
+      "stream_type": "live",
+      "stream_id": 25,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/c/ce/Ifilm2logo.png",
+      "epg_channel_id": "iFilm2.ir@SD",
+      "category_id": "7",
+      "direct_source": "https://live.presstv.co.uk/hls/ifilm2.m3u8"
+    },
+    {
+      "num": 26,
+      "name": "iFilm Arabic group-title=\"فیلم و موسیقی\"",
+      "stream_type": "live",
+      "stream_id": 26,
+      "stream_icon": "",
+      "epg_channel_id": "iFilmArabic.ir@SD",
+      "category_id": "8",
+      "direct_source": "https://live.presstv.co.uk/hls/ifilmar.m3u8"
+    },
+    {
+      "num": 27,
+      "name": "iFilm English group-title=\"فیلم و موسیقی\"",
+      "stream_type": "live",
+      "stream_id": 27,
+      "stream_icon": "",
+      "epg_channel_id": "iFilmEnglish.ir@SD",
+      "category_id": "8",
+      "direct_source": "https://live.presstv.co.uk/hls/ifilmen.m3u8"
+    },
+    {
+      "num": 28,
+      "name": "Meta Film TV",
+      "stream_type": "live",
+      "stream_id": 28,
+      "stream_icon": "",
+      "epg_channel_id": "MetaFilmTV.ir@SD",
+      "category_id": "7",
+      "direct_source": "https://metafilmhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 29,
+      "name": "Classic TV",
+      "stream_type": "live",
+      "stream_id": 29,
+      "stream_icon": "",
+      "epg_channel_id": "ClassicTV.ir@SD",
+      "category_id": "10",
+      "direct_source": "https://clshls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 30,
+      "name": "BBC Persian (1080p)",
+      "stream_type": "live",
+      "stream_id": 30,
+      "stream_icon": "https://i.imgur.com/4uTMnPb.png",
+      "epg_channel_id": "BBCPersian.uk@SD",
+      "category_id": "11",
+      "direct_source": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/t=3840/v=pv14/b=5070016/main.m3u8"
+    },
+    {
+      "num": 31,
+      "name": "Iran International (1080p)",
+      "stream_type": "live",
+      "stream_id": 31,
+      "stream_icon": "https://i.imgur.com/55RpaF3.png",
+      "epg_channel_id": "IranInternational.uk@SD",
+      "category_id": "11",
+      "direct_source": "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8"
+    },
+    {
+      "num": 32,
+      "name": "ایران اینترنشنال",
+      "stream_type": "live",
+      "stream_id": 32,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/iraninternational.default.svg",
+      "epg_channel_id": "",
+      "category_id": "12",
+      "direct_source": "https://live.livetvstream.co.uk/LS-63503-4/index.m3u8"
+    },
+    {
+      "num": 33,
+      "name": "VoA TV Persian (1080p)",
+      "stream_type": "live",
+      "stream_id": 33,
+      "stream_icon": "https://i.imgur.com/TmqComb.png",
+      "epg_channel_id": "VoATVPersian.us@SD",
+      "category_id": "11",
+      "direct_source": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8"
+    },
+    {
+      "num": 34,
+      "name": "رادیو فردا TV",
+      "stream_type": "live",
+      "stream_id": 34,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/radiofarda.default.svg",
+      "epg_channel_id": "",
+      "category_id": "12",
+      "direct_source": "https://rferl-ingest.akamaized.net/hls/live/2121768/tvmc01/playlist.m3u8"
+    },
+    {
+      "num": 35,
+      "name": "MBC Persia",
+      "stream_type": "live",
+      "stream_id": 35,
+      "stream_icon": "https://www.aparatchi.com/images/chanells-logo/mbcpersia.svg",
+      "epg_channel_id": "",
+      "category_id": "13",
+      "direct_source": "https://hls.mbcpersia.live/hls/stream.m3u8"
+    },
+    {
+      "num": 36,
+      "name": "MBC Persia (1080p)",
+      "stream_type": "live",
+      "stream_id": 36,
+      "stream_icon": "https://i.imgur.com/4FXiyjn.png",
+      "epg_channel_id": "MBCPersia.ae@SD",
+      "category_id": "4",
+      "direct_source": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+    },
+    {
+      "num": 37,
+      "name": "IRIB 3 (1082p)",
+      "stream_type": "live",
+      "stream_id": 37,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IRIB_TV3_LOGO.svg/960px-IRIB_TV3_LOGO.svg.png",
+      "epg_channel_id": "IRIB3.ir@SD",
+      "category_id": "1",
+      "direct_source": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8"
+    },
+    {
+      "num": 38,
+      "name": "شبکه 3",
+      "stream_type": "live",
+      "stream_id": 38,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/MWUxYmE4YjJhZTc4OWZiOTVkMzczODdkN2NjY2I4YjNiZTFjYjRiODM3NjhiMzcxOGI5YzdjMWNlODA3YjMzYg/default",
+      "epg_channel_id": "IRIB3.ir",
+      "category_id": "5",
+      "direct_source": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8"
+    },
+    {
+      "num": 39,
+      "name": "IRIB 1 (1080p)",
+      "stream_type": "live",
+      "stream_id": 39,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png",
+      "epg_channel_id": "IRIB1.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8"
+    },
+    {
+      "num": 40,
+      "name": "IRIB 2 (1082p)",
+      "stream_type": "live",
+      "stream_id": 40,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IRIB_TV2_logo.svg/960px-IRIB_TV2_logo.svg.png",
+      "epg_channel_id": "IRIB2.ir@SD",
+      "category_id": "14",
+      "direct_source": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8"
+    },
+    {
+      "num": 41,
+      "name": "شبکه 2",
+      "stream_type": "live",
+      "stream_id": 41,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/MzYyMzM1NmVhYjc5MmZlY2ZmNzJlMGY3ZmJjZjc5Y2UwNDkyODQxNDU4YzU5MjE0MzFlYjg4NWM4NDZiNzA5NA/default",
+      "epg_channel_id": "IRIB2.ir",
+      "category_id": "5",
+      "direct_source": "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8"
+    },
+    {
+      "num": 42,
+      "name": "Nasim (1080p)",
+      "stream_type": "live",
+      "stream_id": 42,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Nasim_TV_logo.svg/960px-Nasim_TV_logo.svg.png",
+      "epg_channel_id": "Nasim.ir@SD",
+      "category_id": "4",
+      "direct_source": "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8"
+    },
+    {
+      "num": 43,
+      "name": "AVA Family",
+      "stream_type": "live",
+      "stream_id": 43,
+      "stream_icon": "",
+      "epg_channel_id": "AVAFamily.ir@SD",
+      "category_id": "15",
+      "direct_source": "https://familyhls.avatv.live/hls/stream.m3u8"
+    },
+    {
+      "num": 44,
+      "name": "PMC",
+      "stream_type": "live",
+      "stream_id": 44,
+      "stream_icon": "https://i.imgur.com/AbrHI7K.png",
+      "epg_channel_id": "PMC.ae@SD",
+      "category_id": "16",
+      "direct_source": "https://pmchls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 45,
+      "name": "PMC Royale (1080p)",
+      "stream_type": "live",
+      "stream_id": 45,
+      "stream_icon": "",
+      "epg_channel_id": "PMCRoyale.ae@SD",
+      "category_id": "16",
+      "direct_source": "https://pmcrohls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 46,
+      "name": "PMC Select",
+      "stream_type": "live",
+      "stream_id": 46,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/pmc.default.svg",
+      "epg_channel_id": "",
+      "category_id": "17",
+      "direct_source": "https://s5.radio.co/sf0a1af54c/listen"
+    },
+    {
+      "num": 47,
+      "name": "PBC Tapesh TV (720p)",
+      "stream_type": "live",
+      "stream_id": 47,
+      "stream_icon": "https://i.imgur.com/50JzsmH.png",
+      "epg_channel_id": "PBCTapeshTV.us@SD",
+      "category_id": "14",
+      "direct_source": "https://iptv.tapesh.tv/tapesh/playlist.m3u8"
+    },
+    {
+      "num": 48,
+      "name": "تپش ایران",
+      "stream_type": "live",
+      "stream_id": 48,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/tapesh2.default.png",
+      "epg_channel_id": "",
+      "category_id": "18",
+      "direct_source": "https://iptv.tapesh.tv/tapeshiran/playlist.m3u8"
+    },
+    {
+      "num": 49,
+      "name": "پرس TV",
+      "stream_type": "live",
+      "stream_id": 49,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/presstv.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8"
+    },
+    {
+      "num": 50,
+      "name": "پرس تی‌وی",
+      "stream_type": "live",
+      "stream_id": 50,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/efcb8d29-8ff5-47f7-926e-ad4a1a577c15/default",
+      "epg_channel_id": "",
+      "category_id": "20",
+      "direct_source": "https://ncdn.telewebion.ir/presstv/live/playlist.m3u8"
+    },
+    {
+      "num": 51,
+      "name": "IRIB 4 (576p)",
+      "stream_type": "live",
+      "stream_id": 51,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_TV4_logo.svg/960px-IRIB_TV4_logo.svg.png",
+      "epg_channel_id": "IRIB4.ir@SD",
+      "category_id": "21",
+      "direct_source": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8"
+    },
+    {
+      "num": 52,
+      "name": "شبکه 4",
+      "stream_type": "live",
+      "stream_id": 52,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/MTc1NzNhNjAxNjlhNDA4NzRhZjYzMzNhNjk2OWY2ZWIyY2JjNTEzM2ZjOTk2ZjViNjUwMTg3YjQ1OGJkMzZmOA/default",
+      "epg_channel_id": "IRIB4.ir",
+      "category_id": "5",
+      "direct_source": "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8"
+    },
+    {
+      "num": 53,
+      "name": "Ofogh TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 53,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/fe/Ofogh_TV_logo.svg/960px-Ofogh_TV_logo.svg.png",
+      "epg_channel_id": "OfoghTV.ir@SD",
+      "category_id": "21",
+      "direct_source": "https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8"
+    },
+    {
+      "num": 54,
+      "name": "IRIB Mostanad (1080p)",
+      "stream_type": "live",
+      "stream_id": 54,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/8/89/Mostanad-tv.png",
+      "epg_channel_id": "IRIBMostanad.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8"
+    },
+    {
+      "num": 55,
+      "name": "IRINN (1080p)",
+      "stream_type": "live",
+      "stream_id": 55,
+      "stream_icon": "https://i.imgur.com/8tzsC9h.png",
+      "epg_channel_id": "IRINN.ir@SD",
+      "category_id": "11",
+      "direct_source": "https://ncdn.telewebion.ir/irinn/live/playlist.m3u8"
+    },
+    {
+      "num": 56,
+      "name": "IRINN 2 (1080p)",
+      "stream_type": "live",
+      "stream_id": 56,
+      "stream_icon": "https://i.imgur.com/8tzsC9h.png",
+      "epg_channel_id": "IRINN2.ir@SD",
+      "category_id": "11",
+      "direct_source": "https://ncdn.telewebion.ir/irinn2/live/playlist.m3u8"
+    },
+    {
+      "num": 57,
+      "name": "Persiana Comedy",
+      "stream_type": "live",
+      "stream_id": 57,
+      "stream_icon": "https://i.imgur.com/DBZ3Pi5.png",
+      "epg_channel_id": "PersianaComedy.fr@SD",
+      "category_id": "22",
+      "direct_source": "https://comedyhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 58,
+      "name": "Persiana Docs",
+      "stream_type": "live",
+      "stream_id": 58,
+      "stream_icon": "",
+      "epg_channel_id": "PersianaDocs.fr@HD",
+      "category_id": "23",
+      "direct_source": "https://scihls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 59,
+      "name": "Persiana Family",
+      "stream_type": "live",
+      "stream_id": 59,
+      "stream_icon": "https://i.imgur.com/lMZsuWi.png",
+      "epg_channel_id": "PersianaFamily.fr@SD",
+      "category_id": "7",
+      "direct_source": "https://familyhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 60,
+      "name": "Persiana Folk",
+      "stream_type": "live",
+      "stream_id": 60,
+      "stream_icon": "",
+      "epg_channel_id": "PersianaFolk.fr@HD",
+      "category_id": "16",
+      "direct_source": "https://sonhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 61,
+      "name": "Persiana Iranian",
+      "stream_type": "live",
+      "stream_id": 61,
+      "stream_icon": "https://i.imgur.com/vqrrpBi.png",
+      "epg_channel_id": "PersianaIranian.fr@SD",
+      "category_id": "7",
+      "direct_source": "https://irhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 62,
+      "name": "Persiana Korea",
+      "stream_type": "live",
+      "stream_id": 62,
+      "stream_icon": "https://i.imgur.com/si2ZnIA.png",
+      "epg_channel_id": "PersianaKorea.fr@SD",
+      "category_id": "7",
+      "direct_source": "https://korhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 63,
+      "name": "Persiana Medical",
+      "stream_type": "live",
+      "stream_id": 63,
+      "stream_icon": "",
+      "epg_channel_id": "PersianaMedical.fr@SD",
+      "category_id": "24",
+      "direct_source": "https://phd2hls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 64,
+      "name": "Persiana Nostalgia",
+      "stream_type": "live",
+      "stream_id": 64,
+      "stream_icon": "https://i.imgur.com/SWO9CKA.png",
+      "epg_channel_id": "PersianaNostalgia.fr@SD",
+      "category_id": "25",
+      "direct_source": "https://noshls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 65,
+      "name": "Persiana Plus",
+      "stream_type": "live",
+      "stream_id": 65,
+      "stream_icon": "https://i.imgur.com/0xttibX.png",
+      "epg_channel_id": "PersianaPlus.fr@SD",
+      "category_id": "7",
+      "direct_source": "https://euhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 66,
+      "name": "Persiana Travel",
+      "stream_type": "live",
+      "stream_id": 66,
+      "stream_icon": "",
+      "epg_channel_id": "PersianaTravel.fr@SD",
+      "category_id": "23",
+      "direct_source": "https://ptravelhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 67,
+      "name": "Persiana Turkiye",
+      "stream_type": "live",
+      "stream_id": 67,
+      "stream_icon": "",
+      "epg_channel_id": "PersianaTurkiye.fr@SD",
+      "category_id": "4",
+      "direct_source": "https://turkhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 68,
+      "name": "Persiana Vibe",
+      "stream_type": "live",
+      "stream_id": 68,
+      "stream_icon": "",
+      "epg_channel_id": "PersianaVibe.fr@HD",
+      "category_id": "16",
+      "direct_source": "https://raphls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 69,
+      "name": "4 Music",
+      "stream_type": "live",
+      "stream_id": 69,
+      "stream_icon": "",
+      "epg_channel_id": "4Music.fr@SD",
+      "category_id": "16",
+      "direct_source": "https://musichls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 70,
+      "name": "Avang TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 70,
+      "stream_icon": "https://i.imgur.com/3I1n7fO.png",
+      "epg_channel_id": "AvangTV.us@SD",
+      "category_id": "16",
+      "direct_source": "https://hls.avang.live/hls/stream.m3u8"
+    },
+    {
+      "num": 71,
+      "name": "Navahang TV (720p)",
+      "stream_type": "live",
+      "stream_id": 71,
+      "stream_icon": "https://i.imgur.com/YteKXJy.png",
+      "epg_channel_id": "NavahangTV.fi@SD",
+      "category_id": "16",
+      "direct_source": "https://hls.navahang.live/hls/stream.m3u8"
+    },
+    {
+      "num": 72,
+      "name": "سان موزیک",
+      "stream_type": "live",
+      "stream_id": 72,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/sunmusic.default.png",
+      "epg_channel_id": "",
+      "category_id": "18",
+      "direct_source": "https://hls.sunmusic.live/hls/stream.m3u8"
+    },
+    {
+      "num": 73,
+      "name": "ABC News",
+      "stream_type": "live",
+      "stream_id": 73,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/abcnews.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+    },
+    {
+      "num": 74,
+      "name": "BBC News",
+      "stream_type": "live",
+      "stream_id": 74,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/bbcworldnews.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8"
+    },
+    {
+      "num": 75,
+      "name": "CBS News",
+      "stream_type": "live",
+      "stream_id": 75,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/cbsnews.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
+    },
+    {
+      "num": 76,
+      "name": "DW News",
+      "stream_type": "live",
+      "stream_id": 76,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/dwdeutschewelle.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+    },
+    {
+      "num": 77,
+      "name": "Newsmax",
+      "stream_type": "live",
+      "stream_id": 77,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/newsmax.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8"
+    },
+    {
+      "num": 78,
+      "name": "IRIB UHD (2160p)",
+      "stream_type": "live",
+      "stream_id": 78,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/960px-IRIB_FARATAR_UHD.png",
+      "epg_channel_id": "IRIBUHD.ir@4K",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/faratar/live/playlist.m3u8"
+    },
+    {
+      "num": 79,
+      "name": "247 Box TV",
+      "stream_type": "live",
+      "stream_id": 79,
+      "stream_icon": "https://i.imgur.com/t5AUthL.png",
+      "epg_channel_id": "247BoxTV.ir@SD",
+      "category_id": "4",
+      "direct_source": "https://hls.247box.live/hls/stream.m3u8"
+    },
+    {
+      "num": 80,
+      "name": "4Kurd",
+      "stream_type": "live",
+      "stream_id": 80,
+      "stream_icon": "https://www.aparatchi.com/images/chanells-logo/4kurd.svg",
+      "epg_channel_id": "4Kurd.fr@SD",
+      "category_id": "16",
+      "direct_source": "https://4kuhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 81,
+      "name": "4U TV (720p)",
+      "stream_type": "live",
+      "stream_id": 81,
+      "stream_icon": "https://i.imgur.com/PexhKwp.png",
+      "epg_channel_id": "4UTV.tr@SD",
+      "category_id": "4",
+      "direct_source": "https://hls.4utv.live/hls/stream.m3u8"
+    },
+    {
+      "num": 82,
+      "name": "Abadan TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 82,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/3/39/Abadan_tv.png",
+      "epg_channel_id": "AbadanTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/abadan/live/playlist.m3u8"
+    },
+    {
+      "num": 83,
+      "name": "Aflak TV (576p)",
+      "stream_type": "live",
+      "stream_id": 83,
+      "stream_icon": "https://i.imgur.com/LkLCHpf.png",
+      "epg_channel_id": "AflakTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/aflak/live/playlist.m3u8"
+    },
+    {
+      "num": 84,
+      "name": "AFN TV (720p)",
+      "stream_type": "live",
+      "stream_id": 84,
+      "stream_icon": "https://i.imgur.com/LctanF8.png",
+      "epg_channel_id": "AFNTV.ir@SD",
+      "category_id": "16",
+      "direct_source": "https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8"
+    },
+    {
+      "num": 85,
+      "name": "Aftab TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 85,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/6/6e/Arak_AFTAB.svg/960px-Arak_AFTAB.svg.png",
+      "epg_channel_id": "AftabTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/aftab/live/playlist.m3u8"
+    },
+    {
+      "num": 86,
+      "name": "Al Arabiya",
+      "stream_type": "live",
+      "stream_id": 86,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Al_Arabiya_Logo.png/320px-Al_Arabiya_Logo.png",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://av.alarabiya.net/alarabiapublish/alarabiya_1080p/chunks.m3u8"
+    },
+    {
+      "num": 87,
+      "name": "Al Jazeera Arabic",
+      "stream_type": "live",
+      "stream_id": 87,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Al_Jazeera_English_channel_logo.svg/320px-Al_Jazeera_English_channel_logo.svg.png",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://live-hls-web-aja.getaj.net/AJA/01.m3u8"
+    },
+    {
+      "num": 88,
+      "name": "Alborz TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 88,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Alborz_TV_logo.svg/960px-Alborz_TV_logo.svg.png",
+      "epg_channel_id": "AlborzTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/alborz/live/playlist.m3u8"
+    },
+    {
+      "num": 89,
+      "name": "Amouzesh TV (576p)",
+      "stream_type": "live",
+      "stream_id": 89,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Amouzesh_TV_logo_%282023%29.svg/500px-Amouzesh_TV_logo_%282023%29.svg.png",
+      "epg_channel_id": "AmouzeshTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8"
+    },
+    {
+      "num": 90,
+      "name": "Ara TV (720p)",
+      "stream_type": "live",
+      "stream_id": 90,
+      "stream_icon": "https://i.ibb.co/dwSHt2SG/Ara.png",
+      "epg_channel_id": "AraTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/ara/live/playlist.m3u8"
+    },
+    {
+      "num": 91,
+      "name": "Arax TV",
+      "stream_type": "live",
+      "stream_id": 91,
+      "stream_icon": "",
+      "epg_channel_id": "AraxTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://araxhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 92,
+      "name": "Arko TV",
+      "stream_type": "live",
+      "stream_id": 92,
+      "stream_icon": "",
+      "epg_channel_id": "ArkoTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://arkhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 93,
+      "name": "Atrak TV (576p)",
+      "stream_type": "live",
+      "stream_id": 93,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/28/Bojnourd_ATRAK_TV.svg/960px-Bojnourd_ATRAK_TV.svg.png",
+      "epg_channel_id": "AtrakTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/atrak/live/playlist.m3u8"
+    },
+    {
+      "num": 94,
+      "name": "Baran TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 94,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/b/b9/TV_Baran.svg/500px-TV_Baran.svg.png",
+      "epg_channel_id": "BaranTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/baran/live/playlist.m3u8"
+    },
+    {
+      "num": 95,
+      "name": "BBC-Earth",
+      "stream_type": "live",
+      "stream_id": 95,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/bbcearth.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8"
+    },
+    {
+      "num": 96,
+      "name": "Bloomberg",
+      "stream_type": "live",
+      "stream_id": 96,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/bloomberg.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://liveproduseast.global.ssl.fastly.net/us/index.m3u8"
+    },
+    {
+      "num": 97,
+      "name": "Boushehr TV (576p)",
+      "stream_type": "live",
+      "stream_id": 97,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/9/94/Bushehr_TV.svg/500px-Bushehr_TV.svg.png",
+      "epg_channel_id": "BoushehrTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8"
+    },
+    {
+      "num": 98,
+      "name": "CGTN English",
+      "stream_type": "live",
+      "stream_id": 98,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/cgtn.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
+    },
+    {
+      "num": 99,
+      "name": "Dej TV",
+      "stream_type": "live",
+      "stream_id": 99,
+      "stream_icon": "",
+      "epg_channel_id": "DejTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://rdejhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 100,
+      "name": "Dena TV (576p)",
+      "stream_type": "live",
+      "stream_id": 100,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/1/1c/Yasuj_DENA.svg/960px-Yasuj_DENA.svg.png",
+      "epg_channel_id": "DenaTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/dena/live/playlist.m3u8"
+    },
+    {
+      "num": 101,
+      "name": "Didgah TV (576p)",
+      "stream_type": "live",
+      "stream_id": 101,
+      "stream_icon": "https://i.imgur.com/3SeAyBS.png",
+      "epg_channel_id": "DidgahTV.us@SD",
+      "category_id": "11",
+      "direct_source": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8"
+    },
+    {
+      "num": 102,
+      "name": "Energy (Iran) (1080p)",
+      "stream_type": "live",
+      "stream_id": 102,
+      "stream_icon": "https://static.telewebion.com/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default",
+      "epg_channel_id": "Energy.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8"
+    },
+    {
+      "num": 103,
+      "name": "English Club TV",
+      "stream_type": "live",
+      "stream_id": 103,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/englishclubtv.default.png",
+      "epg_channel_id": "",
+      "category_id": "26",
+      "direct_source": "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
+    },
+    {
+      "num": 104,
+      "name": "Erfan Halgheh TV (720p)",
+      "stream_type": "live",
+      "stream_id": 104,
+      "stream_icon": "https://i.ibb.co/mGC5BMR/erfan-halgheh-tv-au.png",
+      "epg_channel_id": "ErfanHalghehTV.ca@SD",
+      "category_id": "27",
+      "direct_source": "https://hls.erfanhalgheh.live/hls/stream.m3u8"
+    },
+    {
+      "num": 105,
+      "name": "Eshragh Network (1080p)",
+      "stream_type": "live",
+      "stream_id": 105,
+      "stream_icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3AM7W8mE877olzjDXmTN_Sxn_cmR_WAlDKPmE62G8E3cJPJwKdRnIa42quYie9z71Lwo&usqp=CAU",
+      "epg_channel_id": "EshraghNetwork.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8"
+    },
+    {
+      "num": 106,
+      "name": "Fars TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 106,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/7/7b/Iribfars.png",
+      "epg_channel_id": "FarsTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/fars/live/playlist.m3u8"
+    },
+    {
+      "num": 107,
+      "name": "Fashion TV",
+      "stream_type": "live",
+      "stream_id": 107,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/fashiontv.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8"
+    },
+    {
+      "num": 108,
+      "name": "France 24 EN",
+      "stream_type": "live",
+      "stream_id": 108,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/france24.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8"
+    },
+    {
+      "num": 109,
+      "name": "FX 2",
+      "stream_type": "live",
+      "stream_id": 109,
+      "stream_icon": "",
+      "epg_channel_id": "FX2.ir@SD",
+      "category_id": "4",
+      "direct_source": "https://toonixhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 110,
+      "name": "Ganj e Hozour TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 110,
+      "stream_icon": "https://i.imgur.com/TnQYtKh.png",
+      "epg_channel_id": "GanjeHozourTV.us@SD",
+      "category_id": "14",
+      "direct_source": "https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8"
+    },
+    {
+      "num": 111,
+      "name": "Gold Star",
+      "stream_type": "live",
+      "stream_id": 111,
+      "stream_icon": "",
+      "epg_channel_id": "GoldStar.ir@SD",
+      "category_id": "7",
+      "direct_source": "https://moviethls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 112,
+      "name": "Habib TV (720p)",
+      "stream_type": "live",
+      "stream_id": 112,
+      "stream_icon": "https://i.ibb.co/spZRy7mg/habib.png",
+      "epg_channel_id": "HabibTV.ir@SD",
+      "category_id": "27",
+      "direct_source": "https://ncdn.telewebion.ir/habib/live/playlist.m3u8"
+    },
+    {
+      "num": 113,
+      "name": "Hamedan TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 113,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/IRIB_Hamadan_tv.svg/960px-IRIB_Hamadan_tv.svg.png",
+      "epg_channel_id": "HamedanTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/sina/live/playlist.m3u8"
+    },
+    {
+      "num": 114,
+      "name": "Hamoon TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 114,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/b/bc/Zahedan_Hamoon.png",
+      "epg_channel_id": "HamoonTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/hamoon/live/playlist.m3u8"
+    },
+    {
+      "num": 115,
+      "name": "ICnet 1",
+      "stream_type": "live",
+      "stream_id": 115,
+      "stream_icon": "https://i.imgur.com/aeS4Sjv.png",
+      "epg_channel_id": "ICnet1.ca@SD",
+      "category_id": "27",
+      "direct_source": "https://icnet1hls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 116,
+      "name": "ICnet 2",
+      "stream_type": "live",
+      "stream_id": 116,
+      "stream_icon": "https://i.imgur.com/Ke5xn4E.png",
+      "epg_channel_id": "ICnet2.ca@SD",
+      "category_id": "27",
+      "direct_source": "https://icnet2hls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 117,
+      "name": "icnet 3",
+      "stream_type": "live",
+      "stream_id": 117,
+      "stream_icon": "",
+      "epg_channel_id": "icnet3.ca@SD",
+      "category_id": "27",
+      "direct_source": "https://ic3hls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 118,
+      "name": "Ilam TV (576p)",
+      "stream_type": "live",
+      "stream_id": 118,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ilam_TV.png/960px-Ilam_TV.png",
+      "epg_channel_id": "IlamTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/ilam/live/playlist.m3u8"
+    },
+    {
+      "num": 119,
+      "name": "Iran Jewish TV (720p)",
+      "stream_type": "live",
+      "stream_id": 119,
+      "stream_icon": "https://i.ibb.co/JWXs7csN/en.png",
+      "epg_channel_id": "IranJewishTV.ir@SD",
+      "category_id": "27",
+      "direct_source": "http://iran620.com:1935/live/IranJewishTv/playlist.m3u8"
+    },
+    {
+      "num": 120,
+      "name": "Iran National Revolution TV",
+      "stream_type": "live",
+      "stream_id": 120,
+      "stream_icon": "",
+      "epg_channel_id": "IranNationalRevolutionTV.us@HD",
+      "category_id": "6",
+      "direct_source": "https://hls.irannrtv.live/hls/stream.m3u8"
+    },
+    {
+      "num": 121,
+      "name": "Isfahan TV (576p)",
+      "stream_type": "live",
+      "stream_id": 121,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/IsfahanTV.svg/960px-IsfahanTV.svg.png",
+      "epg_channel_id": "IsfahanTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/esfahan/live/playlist.m3u8"
+    },
+    {
+      "num": 122,
+      "name": "Jahanbin TV (576p)",
+      "stream_type": "live",
+      "stream_id": 122,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/4/4a/Shahrekord_Jahanbin.svg/960px-Shahrekord_Jahanbin.svg.png",
+      "epg_channel_id": "JahanbinTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/jahanbin/live/playlist.m3u8"
+    },
+    {
+      "num": 123,
+      "name": "Kanal Jadid",
+      "stream_type": "live",
+      "stream_id": 123,
+      "stream_icon": "https://i.imgur.com/7oGGgfD.png",
+      "epg_channel_id": "KanalJadid.uk@SD",
+      "category_id": "14",
+      "direct_source": "https://kjhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 124,
+      "name": "Kerman TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 124,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kerman_irib_logo_%28blue_version%29.png/960px-Kerman_irib_logo_%28blue_version%29.png",
+      "epg_channel_id": "KermanTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/kerman/live/playlist.m3u8"
+    },
+    {
+      "num": 125,
+      "name": "Khalij-e Fars TV (576p)",
+      "stream_type": "live",
+      "stream_id": 125,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/7/7c/Bandar_KHALI_J_e_FARS_TV.svg/960px-Bandar_KHALI_J_e_FARS_TV.svg.png",
+      "epg_channel_id": "KhalijeFarsTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/khalijefars/live/playlist.m3u8"
+    },
+    {
+      "num": 126,
+      "name": "Khavaran TV (576p)",
+      "stream_type": "live",
+      "stream_id": 126,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/8/86/KHAVARAN_tv.png",
+      "epg_channel_id": "KhavaranTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/khavaran/live/playlist.m3u8"
+    },
+    {
+      "num": 127,
+      "name": "Khorasan Razavi TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 127,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/b/bd/%D9%84%D9%88%DA%AF%D9%88_%D8%B4%D8%A8%DA%A9%D9%87_%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86_%D8%B1%D8%B6%D9%88%DB%8C.png",
+      "epg_channel_id": "KhorasanRazaviTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/khorasanrazavi/live/playlist.m3u8"
+    },
+    {
+      "num": 128,
+      "name": "Khozestan TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 128,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/9/9a/Ahwaz_TV.svg/960px-Ahwaz_TV.svg.png",
+      "epg_channel_id": "KhozestanTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/khoozestan/live/playlist.m3u8"
+    },
+    {
+      "num": 129,
+      "name": "KIRN 670",
+      "stream_type": "live",
+      "stream_id": 129,
+      "stream_icon": "https://www.parsatv.com/index_files/channels/kirn.jpg",
+      "epg_channel_id": "",
+      "category_id": "17",
+      "direct_source": "https://ice41.securenetsystems.net/KIRN"
+    },
+    {
+      "num": 130,
+      "name": "Kish TV (576p)",
+      "stream_type": "live",
+      "stream_id": 130,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/1/14/Kish_tv.svg/960px-Kish_tv.svg.png",
+      "epg_channel_id": "KishTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/kish/live/playlist.m3u8"
+    },
+    {
+      "num": 131,
+      "name": "Kordestan TV (576p)",
+      "stream_type": "live",
+      "stream_id": 131,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/2c/Sanandaj_KORDESTAN.svg/960px-Sanandaj_KORDESTAN.svg.png",
+      "epg_channel_id": "KordestanTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8"
+    },
+    {
+      "num": 132,
+      "name": "LabbaykTV (720p)",
+      "stream_type": "live",
+      "stream_id": 132,
+      "stream_icon": "https://static.telewebion.com/channelsLogo/ZDVlODRiYjI3NWUyOTFmOGJmYjIwOTQyMDAyMzRkMmUzYjVmOGUyMTBhNTE0MGI5ZDAyOTMzZDdmZDQyNDM5OA/default",
+      "epg_channel_id": "LabbaykTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8"
+    },
+    {
+      "num": 133,
+      "name": "LoveWorld Persia (720p)",
+      "stream_type": "live",
+      "stream_id": 133,
+      "stream_icon": "https://i.imgur.com/Vd2xPxh.png",
+      "epg_channel_id": "LoveWorldPersia.ng@SD",
+      "category_id": "27",
+      "direct_source": "https://cdn3.wowza.com/5/aVJETlF0UFdmYTFu/LWPP/ngrp:persia.stream_all/playlist.m3u8"
+    },
+    {
+      "num": 134,
+      "name": "Maah TV (720p)",
+      "stream_type": "live",
+      "stream_id": 134,
+      "stream_icon": "https://i.imgur.com/FkyueH6.png",
+      "epg_channel_id": "MaahTV.my@SD",
+      "category_id": "7",
+      "direct_source": "https://hls.maahtv.live/hls/stream.m3u8"
+    },
+    {
+      "num": 135,
+      "name": "Mahabad TV (576p)",
+      "stream_type": "live",
+      "stream_id": 135,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/c/cb/Mahabad_tv.png",
+      "epg_channel_id": "MahabadTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8"
+    },
+    {
+      "num": 136,
+      "name": "Marjaeyat TV Persian (240p) [Not 24/7]",
+      "stream_type": "live",
+      "stream_id": 136,
+      "stream_icon": "https://i.imgur.com/fCj05f0.png",
+      "epg_channel_id": "MarjaeyatTVPersian.iq@SD",
+      "category_id": "27",
+      "direct_source": "https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8"
+    },
+    {
+      "num": 137,
+      "name": "Miami TV",
+      "stream_type": "live",
+      "stream_id": 137,
+      "stream_icon": "https://www.parsatv.com/index_files/channels/miamitv.png",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://59ec5453559f0.streamlock.net/miamitv/smil:WEB4141/chunklist.m3u8"
+    },
+    {
+      "num": 138,
+      "name": "Mihan TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 138,
+      "stream_icon": "https://i.imgur.com/XEMsM7w.png",
+      "epg_channel_id": "MihanTV.ir@SD",
+      "category_id": "11",
+      "direct_source": "https://iptv.mihantv.com/mihantv/playlist.m3u8"
+    },
+    {
+      "num": 139,
+      "name": "MTC",
+      "stream_type": "live",
+      "stream_id": 139,
+      "stream_icon": "https://i.imgur.com/JxoAR4j.png",
+      "epg_channel_id": "MTC.us@SD",
+      "category_id": "6",
+      "direct_source": "https://mtchls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 140,
+      "name": "National Iranian Congress TV",
+      "stream_type": "live",
+      "stream_id": 140,
+      "stream_icon": "https://iraniancongress.com/tv/logo.png",
+      "epg_channel_id": "NationalIranianCongressTV.us@SD",
+      "category_id": "11",
+      "direct_source": "https://tv.iraniancongress.com/stream/tv.m3u8"
+    },
+    {
+      "num": 141,
+      "name": "NHK World",
+      "stream_type": "live",
+      "stream_id": 141,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/nhkworld.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://nhk.lls.pbs.org/index.m3u8"
+    },
+    {
+      "num": 142,
+      "name": "Noor TV (Iran) (576p)",
+      "stream_type": "live",
+      "stream_id": 142,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/960px-Qum_Noor_TV.svg.png",
+      "epg_channel_id": "NoorTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/noor/live/playlist.m3u8"
+    },
+    {
+      "num": 143,
+      "name": "Nour TV",
+      "stream_type": "live",
+      "stream_id": 143,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",
+      "epg_channel_id": "NourTV.ae@SD",
+      "category_id": "27",
+      "direct_source": "https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8"
+    },
+    {
+      "num": 144,
+      "name": "OXIR TV",
+      "stream_type": "live",
+      "stream_id": 144,
+      "stream_icon": "https://i.imgur.com/MGMhUDx.png",
+      "epg_channel_id": "OXIRTV.ir@SD",
+      "category_id": "4",
+      "direct_source": "https://hls.oxir.live/hls/stream.m3u8"
+    },
+    {
+      "num": 145,
+      "name": "Palestinetv (720p)",
+      "stream_type": "live",
+      "stream_id": 145,
+      "stream_icon": "https://i.ibb.co/svrZNZTX/Palestine.png",
+      "epg_channel_id": "Palestinetv.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/palestine/live/playlist.m3u8"
+    },
+    {
+      "num": 146,
+      "name": "Pars TV",
+      "stream_type": "live",
+      "stream_id": 146,
+      "stream_icon": "https://i.imgur.com/RQ5DzEE.png",
+      "epg_channel_id": "ParsTV.us@SD",
+      "category_id": "14",
+      "direct_source": "https://parshls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 147,
+      "name": "Payam Javan TV (720p) [Not 24/7]",
+      "stream_type": "live",
+      "stream_id": 147,
+      "stream_icon": "https://i.imgur.com/GYfsHh9.png",
+      "epg_channel_id": "PayamJavanTV.us@SD",
+      "category_id": "24",
+      "direct_source": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8"
+    },
+    {
+      "num": 148,
+      "name": "Payame Aramesh TV (720p)",
+      "stream_type": "live",
+      "stream_id": 148,
+      "stream_icon": "https://i.imgur.com/WaPr0t0.png",
+      "epg_channel_id": "PayameArameshTV.us@SD",
+      "category_id": "27",
+      "direct_source": "https://hls.keshishhamid.live/hls/stream.m3u8"
+    },
+    {
+      "num": 149,
+      "name": "Payvand TV (Iran) (720p) [Not 24/7]",
+      "stream_type": "live",
+      "stream_id": 149,
+      "stream_icon": "https://i.imgur.com/o2Ww77N.png",
+      "epg_channel_id": "PayvandTV.ir@SD",
+      "category_id": "27",
+      "direct_source": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8"
+    },
+    {
+      "num": 150,
+      "name": "Qazvin TV (576p)",
+      "stream_type": "live",
+      "stream_id": 150,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/QazvinTV.svg/960px-QazvinTV.svg.png",
+      "epg_channel_id": "QazvinTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8"
+    },
+    {
+      "num": 151,
+      "name": "RasoulallahTv (1080p)",
+      "stream_type": "live",
+      "stream_id": 151,
+      "stream_icon": "https://i.imgur.com/Jh5ADee.png",
+      "epg_channel_id": "RasoulallahTv.ir@HD",
+      "category_id": "27",
+      "direct_source": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8"
+    },
+    {
+      "num": 152,
+      "name": "Razavi TV (720p)",
+      "stream_type": "live",
+      "stream_id": 152,
+      "stream_icon": "https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default",
+      "epg_channel_id": "RazaviTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/razavi/live/playlist.m3u8"
+    },
+    {
+      "num": 153,
+      "name": "Reality",
+      "stream_type": "live",
+      "stream_id": 153,
+      "stream_icon": "https://www.persianagroup.tv/assets/logos/reality.png",
+      "epg_channel_id": "reality",
+      "category_id": "26",
+      "direct_source": "https://realhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 154,
+      "name": "RFI فارسی",
+      "stream_type": "live",
+      "stream_id": 154,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/radiofranceinternationalpersia.default.png",
+      "epg_channel_id": "",
+      "category_id": "17",
+      "direct_source": "https://rfipersan96k.ice.infomaniak.ch/rfipersan-96k.mp3"
+    },
+    {
+      "num": 155,
+      "name": "RJTV (1080p)",
+      "stream_type": "live",
+      "stream_id": 155,
+      "stream_icon": "https://i.imgur.com/a1zuW2C.png",
+      "epg_channel_id": "RJTV.us@SD",
+      "category_id": "16",
+      "direct_source": "https://rjtvhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 156,
+      "name": "Roya TV (720p)",
+      "stream_type": "live",
+      "stream_id": 156,
+      "stream_icon": "https://static.telewebion.com/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default",
+      "epg_channel_id": "RoyaTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/iribu/live/playlist.m3u8"
+    },
+    {
+      "num": 157,
+      "name": "Russia Today",
+      "stream_type": "live",
+      "stream_id": 157,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/russiatoday.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8"
+    },
+    {
+      "num": 158,
+      "name": "Sabalan TV (576p)",
+      "stream_type": "live",
+      "stream_id": 158,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png",
+      "epg_channel_id": "SabalanTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8"
+    },
+    {
+      "num": 159,
+      "name": "Sabz TV (576p)",
+      "stream_type": "live",
+      "stream_id": 159,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Logo_Golestan.png/960px-Logo_Golestan.png",
+      "epg_channel_id": "SabzTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/sabz/live/playlist.m3u8"
+    },
+    {
+      "num": 160,
+      "name": "Sahand TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 160,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/3/37/Tabriz_Sahand.svg/960px-Tabriz_Sahand.svg.png",
+      "epg_channel_id": "SahandTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/sahand/live/playlist.m3u8"
+    },
+    {
+      "num": 161,
+      "name": "Salamat TV (576p)",
+      "stream_type": "live",
+      "stream_id": 161,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/f/f0/IRIB_Salamat_Logo.png",
+      "epg_channel_id": "SalamatTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/salamat/live/playlist.m3u8"
+    },
+    {
+      "num": 162,
+      "name": "Sarbedaran TV (720p)",
+      "stream_type": "live",
+      "stream_id": 162,
+      "stream_icon": "https://static.telewebion.com/channelsLogo/ad6e035d-4215-4d88-a25e-da6ff8e0526f/default",
+      "epg_channel_id": "SarbedaranTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/sarbedaran/live/playlist.m3u8"
+    },
+    {
+      "num": 163,
+      "name": "Semnan TV (576p)",
+      "stream_type": "live",
+      "stream_id": 163,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/3/35/Semnan_TV.png",
+      "epg_channel_id": "SemnanTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/semnan/live/playlist.m3u8"
+    },
+    {
+      "num": 164,
+      "name": "Sepehr TV (720p)",
+      "stream_type": "live",
+      "stream_id": 164,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Sepehrtv.png/960px-Sepehrtv.png",
+      "epg_channel_id": "SepehrTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/sepehr/live/playlist.m3u8"
+    },
+    {
+      "num": 165,
+      "name": "Setareh TV",
+      "stream_type": "live",
+      "stream_id": 165,
+      "stream_icon": "https://www.setareh.tv/images/logo/logo.webp",
+      "epg_channel_id": "SetarehTV.uk@SD",
+      "category_id": "6",
+      "direct_source": "https://setarehhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 166,
+      "name": "SetMix",
+      "stream_type": "live",
+      "stream_id": 166,
+      "stream_icon": "https://www.persianagroup.tv/assets/logos/setmix.png",
+      "epg_channel_id": "setmix",
+      "category_id": "26",
+      "direct_source": "https://setmixhls.persiana.live/hls/stream.m3u8"
+    },
+    {
+      "num": 167,
+      "name": "Shabakeh 7",
+      "stream_type": "live",
+      "stream_id": 167,
+      "stream_icon": "https://i.imgur.com/oHmh5Jb.png",
+      "epg_channel_id": "Shabakeh7.us@SD",
+      "category_id": "4",
+      "direct_source": "https://sh7hls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 168,
+      "name": "Simaye Azadi (1080p)",
+      "stream_type": "live",
+      "stream_id": 168,
+      "stream_icon": "https://i.imgur.com/yXcczMq.png",
+      "epg_channel_id": "SimayeAzadi.uk@SD",
+      "category_id": "14",
+      "direct_source": "https://simaytv.akamaized.net/hls/live/2043550/simayhls/index.m3u8"
+    },
+    {
+      "num": 169,
+      "name": "SL 1",
+      "stream_type": "live",
+      "stream_id": 169,
+      "stream_icon": "https://i.imgur.com/n9cuM2W.jpg",
+      "epg_channel_id": "SL1.ir@SD",
+      "category_id": "7",
+      "direct_source": "https://slonehls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 170,
+      "name": "SL 2",
+      "stream_type": "live",
+      "stream_id": 170,
+      "stream_icon": "https://i.imgur.com/BVuUx5R.jpg",
+      "epg_channel_id": "SL2.ir@SD",
+      "category_id": "7",
+      "direct_source": "https://sltwohls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 171,
+      "name": "T2 TV",
+      "stream_type": "live",
+      "stream_id": 171,
+      "stream_icon": "https://i.imgur.com/Wu8MBb7.png",
+      "epg_channel_id": "T2TV.ir@SD",
+      "category_id": "16",
+      "direct_source": "https://t2hls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 172,
+      "name": "Tabarestan TV (576p)",
+      "stream_type": "live",
+      "stream_id": 172,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/IRIB_Mazandaran_Last_Orange_Logo.png/960px-IRIB_Mazandaran_Last_Orange_Logo.png",
+      "epg_channel_id": "TabarestanTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8"
+    },
+    {
+      "num": 173,
+      "name": "Tehran TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 173,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/IRIBTV5.svg/500px-IRIBTV5.svg.png",
+      "epg_channel_id": "TehranTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/tehran/live/playlist.m3u8"
+    },
+    {
+      "num": 174,
+      "name": "Tin TV (720p)",
+      "stream_type": "live",
+      "stream_id": 174,
+      "stream_icon": "https://i.imgur.com/hMqGs94.png",
+      "epg_channel_id": "TinTV.us@SD",
+      "category_id": "4",
+      "direct_source": "https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8"
+    },
+    {
+      "num": 175,
+      "name": "TM TV (United States) (720p)",
+      "stream_type": "live",
+      "stream_id": 175,
+      "stream_icon": "https://tmlive.tv/wp-content/uploads/2018/07/immigration-consultants-network-en-.png",
+      "epg_channel_id": "TMTV.us@SD",
+      "category_id": "14",
+      "direct_source": "https://hls.tmtv.live/hls/stream.m3u8"
+    },
+    {
+      "num": 176,
+      "name": "Travelxp",
+      "stream_type": "live",
+      "stream_id": 176,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/travelxp.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8"
+    },
+    {
+      "num": 177,
+      "name": "TRT World",
+      "stream_type": "live",
+      "stream_id": 177,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/trtworld.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+    },
+    {
+      "num": 178,
+      "name": "True-Crime",
+      "stream_type": "live",
+      "stream_id": 178,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/truecrime.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://amg00376-magellan-amg00376c11-rakuten-us-1700.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowww-rakutenus/playlist.m3u8"
+    },
+    {
+      "num": 179,
+      "name": "TV ITN",
+      "stream_type": "live",
+      "stream_id": 179,
+      "stream_icon": "https://i.imgur.com/U4sKHWy.png",
+      "epg_channel_id": "TVITN.ir@SD",
+      "category_id": "4",
+      "direct_source": "https://itnhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 180,
+      "name": "TVA Nava (720p)",
+      "stream_type": "live",
+      "stream_id": 180,
+      "stream_icon": "https://i.imgur.com/JRxrsrw.png",
+      "epg_channel_id": "TVANava.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/nava/live/playlist.m3u8"
+    },
+    {
+      "num": 181,
+      "name": "West Azerbaijan TV (576p)",
+      "stream_type": "live",
+      "stream_id": 181,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png",
+      "epg_channel_id": "WestAzerbaijanTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8"
+    },
+    {
+      "num": 182,
+      "name": "WION",
+      "stream_type": "live",
+      "stream_id": 182,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/wion.default.svg",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8"
+    },
+    {
+      "num": 183,
+      "name": "Yazd TV (576p)",
+      "stream_type": "live",
+      "stream_id": 183,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yazd_taban.svg/960px-Yazd_taban.svg.png",
+      "epg_channel_id": "YazdTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/taban/live/playlist.m3u8"
+    },
+    {
+      "num": 184,
+      "name": "YourTime TV",
+      "stream_type": "live",
+      "stream_id": 184,
+      "stream_icon": "https://i.imgur.com/X38vWJ1.png",
+      "epg_channel_id": "YourTimeTV.ir@SD",
+      "category_id": "4",
+      "direct_source": "https://hls.yourtime.live/hls/stream.m3u8"
+    },
+    {
+      "num": 185,
+      "name": "Zagros TV (Iran) (576p)",
+      "stream_type": "live",
+      "stream_id": 185,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png",
+      "epg_channel_id": "ZagrosTV.ir@SD",
+      "category_id": "14",
+      "direct_source": "https://ncdn.telewebion.ir/zagros/live/playlist.m3u8"
+    },
+    {
+      "num": 186,
+      "name": "Zed TV",
+      "stream_type": "live",
+      "stream_id": 186,
+      "stream_icon": "",
+      "epg_channel_id": "ZedTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://zedhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 187,
+      "name": "اسرائیل پارس",
+      "stream_type": "live",
+      "stream_id": 187,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/israelparstv.default.png",
+      "epg_channel_id": "",
+      "category_id": "12",
+      "direct_source": "https://live.pars-israel.com/tmp_hls/iptv/index.m3u8"
+    },
+    {
+      "num": 188,
+      "name": "الجزیره انگلیسی",
+      "stream_type": "live",
+      "stream_id": 188,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Al_Jazeera_English_Logo.png/320px-Al_Jazeera_English_Logo.png",
+      "epg_channel_id": "",
+      "category_id": "19",
+      "direct_source": "https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8"
+    },
+    {
+      "num": 189,
+      "name": "ایران فردا",
+      "stream_type": "live",
+      "stream_id": 189,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/iranefardatv.default.png",
+      "epg_channel_id": "",
+      "category_id": "12",
+      "direct_source": "https://hls.iranfarda.live/hls/stream.m3u8"
+    },
+    {
+      "num": 190,
+      "name": "بسیج",
+      "stream_type": "live",
+      "stream_id": 190,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/channelsLogo/b6cbcc98-43cd-4fb8-9f0c-7a4a63a782e8/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/basij/live/playlist.m3u8"
+    },
+    {
+      "num": 191,
+      "name": "زعفران",
+      "stream_type": "live",
+      "stream_id": 191,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/bc660d9e-4d2d-450f-bbff-517326d59695/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/zaferan/live/playlist.m3u8"
+    },
+    {
+      "num": 192,
+      "name": "زن TV",
+      "stream_type": "live",
+      "stream_id": 192,
+      "stream_icon": "https://raw.githubusercontent.com/picons/picons/master/build-source/logos/zantv.default.svg",
+      "epg_channel_id": "",
+      "category_id": "12",
+      "direct_source": "https://wmtvhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 193,
+      "name": "مثبت یک",
+      "stream_type": "live",
+      "stream_id": 193,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/1a4aba4f-bb6e-410c-b3e9-79dcf0136938/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/tv1plus/live/playlist.m3u8"
+    },
+    {
+      "num": 194,
+      "name": "ملی گرا",
+      "stream_type": "live",
+      "stream_id": 194,
+      "stream_icon": "https://www.parsatv.com/index_files/channels/melligtv.jpg",
+      "epg_channel_id": "",
+      "category_id": "12",
+      "direct_source": "https://mellihls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 195,
+      "name": "مکران",
+      "stream_type": "live",
+      "stream_id": 195,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/702e94fb-d94a-4e3a-8c6a-ef214cfba344/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/makran/live/playlist.m3u8"
+    },
+    {
+      "num": 196,
+      "name": "نت TV",
+      "stream_type": "live",
+      "stream_id": 196,
+      "stream_icon": "https://www.parsatv.com/index_files/channels/nettv.png",
+      "epg_channel_id": "",
+      "category_id": "28",
+      "direct_source": "https://nethls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 197,
+      "name": "نصف جهان",
+      "stream_type": "live",
+      "stream_id": 197,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/b7e08873-2f50-4d6b-86cf-e4be4177852c/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/nesfejahan/live/playlist.m3u8"
+    },
+    {
+      "num": 198,
+      "name": "نوین",
+      "stream_type": "live",
+      "stream_id": 198,
+      "stream_icon": "https://www.parsatv.com/index_files/channels/novintv.png",
+      "epg_channel_id": "",
+      "category_id": "12",
+      "direct_source": "https://stream.novin.live/hls/playlist.m3u8"
+    },
+    {
+      "num": 199,
+      "name": "نگارستان",
+      "stream_type": "live",
+      "stream_id": 199,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/5f6a1a7c-fae5-4e63-a22c-b7e3e409cba1/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/negarestan/live/playlist.m3u8"
+    },
+    {
+      "num": 200,
+      "name": "کارون",
+      "stream_type": "live",
+      "stream_id": 200,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/448a8dca-ab58-4533-8d71-ad74b8812c79/default",
+      "epg_channel_id": "KaroonTV.ir",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/karoon/live/playlist.m3u8"
+    },
+    {
+      "num": 201,
+      "name": "کاسپین",
+      "stream_type": "live",
+      "stream_id": 201,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/bfd64daa-7e88-429c-a74c-d17eabda48e3/default",
+      "epg_channel_id": "",
+      "category_id": "2",
+      "direct_source": "https://ncdn.telewebion.ir/caspian/live/playlist.m3u8"
+    },
+    {
+      "num": 202,
+      "name": "Al-Mahdi TV (1080p)",
+      "stream_type": "live",
+      "stream_id": 202,
+      "stream_icon": "https://i.imgur.com/S1YM83i.png",
+      "epg_channel_id": "AlMahdiTV.us@SD",
+      "category_id": "27",
+      "direct_source": "https://iptv.almahditv.com/almahditv/playlist.m3u8"
+    },
+    {
+      "num": 203,
+      "name": "Imam Hussein TV 6 (1080p)",
+      "stream_type": "live",
+      "stream_id": 203,
+      "stream_icon": "https://i.imgur.com/lqhU0PY.png",
+      "epg_channel_id": "ImamHusseinTV6.iq@SD",
+      "category_id": "27",
+      "direct_source": "http://live.imamhossaintv.com/live/ih6.m3u8"
+    },
+    {
+      "num": 204,
+      "name": "Kalemeh TV",
+      "stream_type": "live",
+      "stream_id": 204,
+      "stream_icon": "https://i.imgur.com/RsKKULI.png",
+      "epg_channel_id": "KalemehTV.uk@SD",
+      "category_id": "27",
+      "direct_source": "https://klmhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 205,
+      "name": "Mohabat TV (Iran) (540p)",
+      "stream_type": "live",
+      "stream_id": 205,
+      "stream_icon": "https://i.imgur.com/Ig0SPev.png",
+      "epg_channel_id": "MohabatTV.ir@SD",
+      "category_id": "27",
+      "direct_source": "http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8"
+    },
+    {
+      "num": 206,
+      "name": "Mohabat TV (United States) (540p)",
+      "stream_type": "live",
+      "stream_id": 206,
+      "stream_icon": "https://i.imgur.com/tucTC1O.jpg",
+      "epg_channel_id": "MohabatTV.us@SD",
+      "category_id": "27",
+      "direct_source": "http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8"
+    },
+    {
+      "num": 207,
+      "name": "Quran TV (Iran) (1080p)",
+      "stream_type": "live",
+      "stream_id": 207,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png",
+      "epg_channel_id": "QuranTV.ir@SD",
+      "category_id": "27",
+      "direct_source": "https://ncdn.telewebion.ir/quran/live/playlist.m3u8"
+    },
+    {
+      "num": 208,
+      "name": "Rahe Nejat TV (720p)",
+      "stream_type": "live",
+      "stream_id": 208,
+      "stream_icon": "",
+      "epg_channel_id": "RaheNejatTV.us@SD",
+      "category_id": "27",
+      "direct_source": "https://hls.rahenejat.live/hls/stream.m3u8"
+    },
+    {
+      "num": 209,
+      "name": "Sat 7 Pars",
+      "stream_type": "live",
+      "stream_id": 209,
+      "stream_icon": "https://i.imgur.com/VTLQeul.png",
+      "epg_channel_id": "Sat7Pars.cy@SD",
+      "category_id": "27",
+      "direct_source": "https://sat7phls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "num": 210,
+      "name": "TBN Nejat TV",
+      "stream_type": "live",
+      "stream_id": 210,
+      "stream_icon": "https://i.imgur.com/e4WffQA.png",
+      "epg_channel_id": "TBNNejatTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://hls.nejat.live/hls/stream.m3u8"
+    },
+    {
+      "num": 211,
+      "name": "Velayat TV (720p)",
+      "stream_type": "live",
+      "stream_id": 211,
+      "stream_icon": "https://static.telewebion.com/channelsLogo/ae05de5b-9fe4-4012-900a-4d0763d6fafc/default",
+      "epg_channel_id": "VelayatTV.ir@SD",
+      "category_id": "6",
+      "direct_source": "https://ncdn.telewebion.ir/velayat/live/playlist.m3u8"
+    },
+    {
+      "num": 212,
+      "name": "Velayat TV Network (480p)",
+      "stream_type": "live",
+      "stream_id": 212,
+      "stream_icon": "https://i.imgur.com/bRQSzhs.png",
+      "epg_channel_id": "VelayatTVNetwork.us@SD",
+      "category_id": "27",
+      "direct_source": "https://nl.livekadeh.com/hls2/velayattv.m3u8"
+    },
+    {
+      "num": 213,
+      "name": "العالم",
+      "stream_type": "live",
+      "stream_id": 213,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/0dbbf481-899d-484b-84cb-4c83c5aca4a0/default",
+      "epg_channel_id": "",
+      "category_id": "20",
+      "direct_source": "https://ncdn.telewebion.ir/alalam/live/playlist.m3u8"
+    },
+    {
+      "num": 214,
+      "name": "الکوثر",
+      "stream_type": "live",
+      "stream_id": 214,
+      "stream_icon": "https://static.telewebion.ir/channelsLogo/NGViODhkMWM0MzFiMzI4MDE0YWJmMDI3NDYzMmY0ZWRhMzJhMmEzODJmMjhlMjYwNjc2MjM3ZDkxNjlhNTg3Zg/default",
+      "epg_channel_id": "",
+      "category_id": "20",
+      "direct_source": "https://ncdn.telewebion.ir/kawthar/live/playlist.m3u8"
+    },
+    {
+      "num": 215,
+      "name": "Amu TV",
+      "stream_type": "live",
+      "stream_id": 215,
+      "stream_icon": "https://i.imgur.com/KXdvPum.png",
+      "epg_channel_id": "AmuTV.us@SD",
+      "category_id": "11",
+      "direct_source": "https://jmc-live.ercdn.net/amutv/amutv.m3u8"
+    },
+    {
+      "num": 216,
+      "name": "Tamadon TV (720p)",
+      "stream_type": "live",
+      "stream_id": 216,
+      "stream_icon": "https://i.imgur.com/edGyj5H.png",
+      "epg_channel_id": "TamadonTV.af@SD",
+      "category_id": "14",
+      "direct_source": "https://hls.tamadon.live/hls/stream.m3u8"
+    },
+    {
+      "num": 217,
+      "name": "RTA (1080p)",
+      "stream_type": "live",
+      "stream_id": 217,
+      "stream_icon": "https://i.imgur.com/pJU2KPh.png",
+      "epg_channel_id": "RTA.af@SD",
+      "category_id": "14",
+      "direct_source": "https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8"
+    },
+    {
+      "num": 218,
+      "name": "WiseHumanTv (1080p)",
+      "stream_type": "live",
+      "stream_id": 218,
+      "stream_icon": "https://i.imgur.com/BT7EtfB.png",
+      "epg_channel_id": "WiseHumanTv.ir@HD",
+      "category_id": "27",
+      "direct_source": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8"
+    },
+    {
+      "num": 219,
+      "name": "Yle TV1 (720p)",
+      "stream_type": "live",
+      "stream_id": 219,
+      "stream_icon": "https://i.imgur.com/6yXZwUL.png",
+      "epg_channel_id": "YleTV1.fi@SD",
+      "category_id": "6",
+      "direct_source": "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8"
+    },
+    {
+      "num": 220,
+      "name": "Yle TV2 (1080p)",
+      "stream_type": "live",
+      "stream_id": 220,
+      "stream_icon": "https://i.imgur.com/4xkc6PL.png",
+      "epg_channel_id": "YleTV2.fi@SD",
+      "category_id": "6",
+      "direct_source": "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8"
+    },
+    {
+      "num": 221,
+      "name": "MTV3 (720p)",
+      "stream_type": "live",
+      "stream_id": 221,
+      "stream_icon": "https://i.imgur.com/C5rQbBM.png",
+      "epg_channel_id": "MTV3.fi@HD",
+      "category_id": "14",
+      "direct_source": "https://live-fi.tvkaista.net/mtv3/live.m3u8"
+    },
+    {
+      "num": 222,
+      "name": "Nelonen (720p)",
+      "stream_type": "live",
+      "stream_id": 222,
+      "stream_icon": "https://i.imgur.com/BFbCyfY.png",
+      "epg_channel_id": "Nelonen.fi@SD",
+      "category_id": "14",
+      "direct_source": "https://live-fi.tvkaista.net/nelonen/live.m3u8"
+    },
+    {
+      "num": 223,
+      "name": "MTV Sub (720p)",
+      "stream_type": "live",
+      "stream_id": 223,
+      "stream_icon": "https://i.imgur.com/rmV8LO1.png",
+      "epg_channel_id": "MTVSub.fi@HD",
+      "category_id": "6",
+      "direct_source": "https://live-fi.tvkaista.net/sub/live.m3u8"
+    },
+    {
+      "num": 224,
+      "name": "Jim (720p)",
+      "stream_type": "live",
+      "stream_id": 224,
+      "stream_icon": "https://i.imgur.com/PkMgY0K.png",
+      "epg_channel_id": "Jim.fi@SD",
+      "category_id": "4",
+      "direct_source": "https://live-fi.tvkaista.net/jim/live.m3u8?hd=true"
+    },
+    {
+      "num": 225,
+      "name": "Liv (720p)",
+      "stream_type": "live",
+      "stream_id": 225,
+      "stream_icon": "https://i.imgur.com/k6NsXBj.png",
+      "epg_channel_id": "Liv.fi@SD",
+      "category_id": "4",
+      "direct_source": "https://live-fi.tvkaista.net/liv/live.m3u8?hd=true"
+    },
+    {
+      "num": 226,
+      "name": "MTV Ava (720p)",
+      "stream_type": "live",
+      "stream_id": 226,
+      "stream_icon": "https://i.imgur.com/WxNCiAk.png",
+      "epg_channel_id": "MTVAva.fi@HD",
+      "category_id": "4",
+      "direct_source": "https://live-fi.tvkaista.net/ava/live.m3u8"
+    },
+    {
+      "num": 227,
+      "name": "Hero (720p) [Not 24/7]",
+      "stream_type": "live",
+      "stream_id": 227,
+      "stream_icon": "https://i.imgur.com/4t5JQLY.png",
+      "epg_channel_id": "Hero.fi@SD",
+      "category_id": "7",
+      "direct_source": "https://live-fi.tvkaista.net/hero/live.m3u8?hd=true"
+    },
+    {
+      "num": 228,
+      "name": "Yle Teema & Fem (1080p)",
+      "stream_type": "live",
+      "stream_id": 228,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png",
+      "epg_channel_id": "YleTeemaFem.fi@SD",
+      "category_id": "6",
+      "direct_source": "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8"
+    },
+    {
+      "num": 229,
+      "name": "STAR Channel (720p)",
+      "stream_type": "live",
+      "stream_id": 229,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
+      "epg_channel_id": "STARChannel.fi@SD",
+      "category_id": "6",
+      "direct_source": "https://live-fi.tvkaista.net/star-channel/live.m3u8"
+    },
+    {
+      "num": 230,
+      "name": "Disney Channel Scandinavia (360p)",
+      "stream_type": "live",
+      "stream_id": 230,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "epg_channel_id": "DisneyChannelScandinavia.uk@SD",
+      "category_id": "3",
+      "direct_source": "http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8"
+    },
+    {
+      "num": 231,
+      "name": "Nicktoons Scandinavia (576p)",
+      "stream_type": "live",
+      "stream_id": 231,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+      "epg_channel_id": "NicktoonsScandinavia.nl@SD",
+      "category_id": "3",
+      "direct_source": "http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8"
+    },
+    {
+      "num": 232,
+      "name": "National Geographic (Finland) (720p) [Geo-blocked]",
+      "stream_type": "live",
+      "stream_id": 232,
+      "stream_icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "epg_channel_id": "NationalGeographic.fi@SD",
+      "category_id": "23",
+      "direct_source": "https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true"
+    },
+    {
+      "num": 233,
+      "name": "Eveo (720p) [Not 24/7]",
+      "stream_type": "live",
+      "stream_id": 233,
+      "stream_icon": "https://i.imgur.com/fFIq7tY.png",
+      "epg_channel_id": "Eveo.fi@SD",
+      "category_id": "14",
+      "direct_source": "https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true"
+    },
+    {
+      "num": 234,
+      "name": "Onni TV (720p)",
+      "stream_type": "live",
+      "stream_id": 234,
+      "stream_icon": "https://i.imgur.com/Vba4jUk.png",
+      "epg_channel_id": "OnniTV.fi@SD",
+      "category_id": "14",
+      "direct_source": "https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8"
+    },
+    {
+      "num": 235,
+      "name": "Taivas TV7 (720p)",
+      "stream_type": "live",
+      "stream_id": 235,
+      "stream_icon": "https://i.imgur.com/JyJNiXy.png",
+      "epg_channel_id": "TaivasTV7.fi@SD",
+      "category_id": "27",
+      "direct_source": "https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8"
+    },
+    {
+      "num": 236,
+      "name": "JRTV Jarviradio (720p)",
+      "stream_type": "live",
+      "stream_id": 236,
+      "stream_icon": "https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg",
+      "epg_channel_id": "JRTVJarviradio.fi@SD",
+      "category_id": "16",
+      "direct_source": "https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8"
+    },
+    {
+      "num": 237,
+      "name": "Nar-TV (360p)",
+      "stream_type": "live",
+      "stream_id": 237,
+      "stream_icon": "https://i.imgur.com/Ht5yePq.png",
+      "epg_channel_id": "NarTV.fi@SD",
+      "category_id": "14",
+      "direct_source": "https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8"
+    },
+    {
+      "num": 238,
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Travel\",RTG int.",
+      "stream_type": "live",
+      "stream_id": 238,
+      "stream_icon": "https://i.imgur.com/ZpUNou4.png",
+      "epg_channel_id": "RTGint.ru@SD",
+      "category_id": "29",
+      "direct_source": "http://213.91.179.28:8000/play/a0bw"
+    }
+  ]
+}
