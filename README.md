@@ -27,3 +27,10 @@ https://raw.githubusercontent.com/Thehosseinzarei/iran-free-iptv-playlist/main/p
 ۴. برای راهنمای برنامه‌ها (EPG) در تنظیمات پلیر این لینک را وارد کنید:
 https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/final.xml.gz
 ۵. به‌روزرسانی کنید و تماشا کنید. همه کانال‌ها رایگان و عمومی‌اند.
+
+## Formats
+- playlist.m3u / playlist.m3u8 — IPTV players
+- playlist.json — apps and websites
+- playlist.csv — Excel
+- playlist.pls — VLC / Winamp
+- playlist.xspf — VLC
