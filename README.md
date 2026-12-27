@@ -16,3 +16,13 @@ Channels belong to their owners. If a stream stops working, it will be cleaned i
 https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/final.xml.gz
 
 Iran / ایران — Persian channels from Iran and Finland.
+
+## نحوه استفاده (فارسی)
+
+۱. یک پلیر IPTV نصب کنید: Televizo یا TiviMate یا VLC
+۲. گزینه «افزودن پلی‌لیست» (Add Playlist) و بعد «M3U Playlist URL» را بزنید
+۳. این لینک را وارد کنید:
+https://raw.githubusercontent.com/Thehosseinzarei/iran-free-iptv-playlist/main/playlist.m3u
+۴. برای راهنمای برنامه‌ها (EPG) در تنظیمات پلیر این لینک را وارد کنید:
+https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/main/final.xml.gz
+۵. به‌روزرسانی کنید و تماشا کنید. همه کانال‌ها رایگان و عمومی‌اند.
